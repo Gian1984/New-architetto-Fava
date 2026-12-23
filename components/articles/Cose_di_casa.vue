@@ -6,7 +6,7 @@
         <div class="max-w-full mx-auto border-b border-black">
           <h1
               id="features-heading"
-              class="text-xl text-left leading-10 mx-auto max-w-full pb-2 font-medium tracking-tight text-gray-400 sm:text-xl"
+              class="text-xl text-left leading-10 mx-auto max-w-full pb-2 font-medium tracking-tight text-gray-600 sm:text-xl"
           >
             ' CASA GRAMSCI ' è su COSE DI CASA, Agosto 2022
           </h1>
@@ -29,7 +29,7 @@
                     :href="photoFull('/img/pubblicazioni/cosedicasa_luglio2022/copertina_cose.webp')"
                     data-fancybox="gallery-cdc"
                     data-caption="Cose di Casa — 8 Agosto 2022 (Copertina)"
-                    class="hover:text-indigo-500 flex items-center gap-2 my-10"
+                    class="hover:text-gray-500 flex items-center gap-2 my-10"
                 >
                   <span>Sfoglia</span>
                   <DocumentMagnifyingGlassIcon class="h-6 w-6" />

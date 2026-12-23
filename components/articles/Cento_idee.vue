@@ -6,7 +6,7 @@
         <div class="max-w-full mx-auto border-b border-black">
           <h1
               id="features-heading"
-              class="text-xl text-left leading-10 mx-auto max-w-full pb-2 font-medium tracking-tight text-gray-400 sm:text-xl"
+              class="text-xl text-left leading-10 mx-auto max-w-full pb-2 font-medium tracking-tight text-gray-600 sm:text-xl"
           >
             ' CASA RIVOLI ' è su 100 IDEE PER RISTRUTTURARE, Luglio 2022
           </h1>
@@ -30,7 +30,7 @@
                     :href="photoFull('/img/pubblicazioni/100idee_luglio2022/copertina_idee.webp')"
                     data-fancybox="gallery-100idee"
                     data-caption="100 Idee per Ristrutturare — Luglio 2022 (Copertina)"
-                    class="hover:text-indigo-500 flex items-center gap-2 my-10"
+                    class="hover:text-gray-500 flex items-center gap-2 my-10"
                 >
                   <span>Sfoglia</span>
                   <DocumentMagnifyingGlassIcon class="h-6 w-6" />

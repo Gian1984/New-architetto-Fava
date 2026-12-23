@@ -15,7 +15,7 @@
             Utilizziamo solo cookie tecnici essenziali e, con il tuo consenso, cookie di
             statistica e di marketing. Puoi gestire le preferenze qui sotto. Maggiori
             dettagli nella
-            <NuxtLink to="/privacy-policy" class="text-indigo-400 underline hover:text-indigo-300">
+            <NuxtLink to="/privacy-policy" class="text-white underline hover:text-gray-300">
               Privacy Policy
             </NuxtLink>.
           </p>
@@ -38,25 +38,25 @@
           </div>
         </div>
 
-        <!-- Azioni -->
-        <div class="flex gap-2 self-end md:self-auto">
+        <!-- Azioni: tre pulsanti identici, come chiede il Garante (stessa dimensione, enfasi e colore) -->
+        <div class="grid w-full grid-cols-3 gap-2 md:w-auto md:shrink-0">
           <button
               type="button"
-              class="rounded px-4 py-2 text-sm bg-gray-700 hover:bg-gray-600"
+              class="rounded px-3 py-2 text-sm font-medium whitespace-nowrap bg-white text-gray-900 hover:bg-gray-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               @click="rejectAll"
           >
             Rifiuta
           </button>
           <button
               type="button"
-              class="rounded px-4 py-2 text-sm bg-indigo-600 hover:bg-indigo-700"
+              class="rounded px-3 py-2 text-sm font-medium whitespace-nowrap bg-white text-gray-900 hover:bg-gray-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               @click="save"
           >
             Salva
           </button>
           <button
               type="button"
-              class="rounded px-4 py-2 text-sm bg-green-600 hover:bg-green-700"
+              class="rounded px-3 py-2 text-sm font-medium whitespace-nowrap bg-white text-gray-900 hover:bg-gray-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               @click="acceptAll"
           >
             Accetta tutto

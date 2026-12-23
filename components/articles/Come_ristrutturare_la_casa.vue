@@ -7,7 +7,7 @@
         <!-- Titolo -->
         <div class="mx-auto max-w-full border-b border-black">
           <h1 id="features-heading"
-              class="text-xl text-left leading-10 mx-auto max-w-7xl pb-2 font-medium tracking-tight text-gray-400">
+              class="text-xl text-left leading-10 mx-auto max-w-7xl pb-2 font-medium tracking-tight text-gray-600">
             ' PAINT IT BLACK ' è su Come Ristrutturare La Casa, Marzo - Aprile 2024
           </h1>
         </div>
@@ -27,7 +27,7 @@
                     :href="photoFull('/img/pubblicazioni/CRC_marzo_aprile_2024/crc_marzo_2024_copertina.webp')"
                     data-fancybox="gallery2"
                     data-caption="Come Ristrutturare La Casa — Mar/Apr 2024"
-                    class="hover:text-indigo-500 flex items-center gap-2 my-10"
+                    class="hover:text-gray-500 flex items-center gap-2 my-10"
                 >
                   Sfoglia
                   <DocumentSearchIcon class="h-6 w-6"/>

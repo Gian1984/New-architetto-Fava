@@ -8,7 +8,7 @@
 
       <p class="mt-6 text-xl leading-8">
         In questa pagina si descrivono le modalità di gestione del sito internet
-        <NuxtLink to="/" class="text-indigo-500 hover:underline">www.favaclaudio.com</NuxtLink>
+        <NuxtLink to="/" class="text-gray-900 underline hover:text-gray-600">www.favaclaudio.com</NuxtLink>
         in riferimento al trattamento dei dati personali degli utenti che lo consultano.
         Si tratta di un’informativa resa ai sensi dell’art. 13 del GDPR 2016/679
         (“Regolamento Europeo Privacy”) per gli utenti che usufruiscono dei servizi del
@@ -25,7 +25,7 @@
         P.IVA 10620700012<br>
         VIA FREJUS, 41 - 10139 TORINO (TO - IT)<br>
         Indirizzo email:
-        <a href="mailto:info@favaclaudio.com" class="text-indigo-500 hover:underline">info@favaclaudio.com</a>
+        <a href="mailto:info@favaclaudio.com" class="text-gray-900 underline hover:text-gray-600">info@favaclaudio.com</a>
       </p>
 
       <h2 class="mt-16 text-3xl font-semibold tracking-tight text-gray-900">

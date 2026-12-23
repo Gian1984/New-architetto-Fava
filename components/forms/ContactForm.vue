@@ -24,7 +24,7 @@
                 <label for="first-name" class="block text-sm font-light text-gray-900">Nome</label>
                 <div class="mt-2.5">
                   <input v-model="firstName" type="text" id="first-name" name="from_name" autocomplete="given-name"
-                         required class="block w-full rounded-md bg-white px-3.5 py-2 text-base text-gray-900 outline-gray-300 focus:outline-indigo-400" />
+                         required class="block w-full rounded-md bg-white px-3.5 py-2 text-base text-gray-900 outline-gray-300 focus:outline-gray-700" />
                 </div>
               </div>
 
@@ -32,7 +32,7 @@
                 <label for="last-name" class="block text-sm font-light text-gray-900">Cognome</label>
                 <div class="mt-2.5">
                   <input v-model="lastName" type="text" id="last-name" name="last_name" autocomplete="family-name"
-                         required class="block w-full rounded-md bg-white px-3.5 py-2 text-base text-gray-900 outline-gray-300 focus:outline-indigo-400" />
+                         required class="block w-full rounded-md bg-white px-3.5 py-2 text-base text-gray-900 outline-gray-300 focus:outline-gray-700" />
                 </div>
               </div>
 
@@ -40,7 +40,7 @@
                 <label for="location" class="block text-sm font-light text-gray-900">Area di interesse</label>
                 <div class="mt-2.5 relative">
                   <select v-model="interestArea" id="location" name="interest_area"
-                          class="w-full appearance-none rounded-md bg-white py-2 pl-3 pr-9 text-base text-gray-900 outline-gray-300 focus:outline-indigo-400 sm:text-sm">
+                          class="w-full appearance-none rounded-md bg-white py-2 pl-3 pr-9 text-base text-gray-900 outline-gray-300 focus:outline-gray-700 sm:text-sm">
                     <option>Scenografie e allestimenti</option>
                     <option selected>Ristrutturazioni</option>
                     <option>Product design</option>
@@ -55,7 +55,7 @@
                 <label for="email" class="block text-sm font-light text-gray-900">Email</label>
                 <div class="mt-2.5">
                   <input v-model="email" type="email" id="email" name="from_email" autocomplete="email" required
-                         class="block w-full rounded-md bg-white px-3.5 py-2 text-base text-gray-900 outline-gray-300 focus:outline-indigo-400" />
+                         class="block w-full rounded-md bg-white px-3.5 py-2 text-base text-gray-900 outline-gray-300 focus:outline-gray-700" />
                 </div>
               </div>
 
@@ -63,7 +63,7 @@
                 <label for="phone-number" class="block text-sm font-light text-gray-900">Telefono</label>
                 <div class="mt-2.5">
                   <input v-model="phoneNumber" type="text" id="phone-number" name="phone"
-                         class="block w-full rounded-md bg-white px-3.5 py-2 text-base text-gray-900 outline-gray-300 focus:outline-indigo-400" />
+                         class="block w-full rounded-md bg-white px-3.5 py-2 text-base text-gray-900 outline-gray-300 focus:outline-gray-700" />
                 </div>
               </div>
 
@@ -71,7 +71,7 @@
                 <label for="message" class="block text-sm font-light text-gray-900">Messaggio</label>
                 <div class="mt-2.5">
                   <textarea v-model="message" id="message" name="message" rows="4" required
-                            class="block w-full rounded-md bg-white px-3.5 py-2 text-base text-gray-900 outline-gray-300 focus:outline-indigo-400"></textarea>
+                            class="block w-full rounded-md bg-white px-3.5 py-2 text-base text-gray-900 outline-gray-300 focus:outline-gray-700"></textarea>
                 </div>
               </div>
 
@@ -85,17 +85,17 @@
                 <label for="captcha" class="block text-sm font-light text-gray-900">Verifica antispam: {{ a }} + {{ b }} = ?</label>
                 <div class="mt-2.5">
                   <input v-model="captchaAnswer" type="number" id="captcha" name="captcha"
-                         class="block w-full rounded-md bg-white px-3.5 py-2 text-base text-gray-900 border focus:outline-indigo-400" />
+                         class="block w-full rounded-md bg-white px-3.5 py-2 text-base text-gray-900 border focus:outline-gray-700" />
                 </div>
               </div>
 
               <div class="sm:col-span-2">
                 <label class="flex gap-3 items-start">
                   <input v-model="consent" type="checkbox" id="consent"
-                         class="mt-1 rounded border-gray-300 focus:outline-indigo-600">
+                         class="mt-1 rounded border-gray-300 focus:outline-gray-700">
                   <span class="font-light text-gray-900 text-sm">
                     Ho letto e accetto
-                    <NuxtLink class="text-indigo-500 hover:text-indigo-600" to="/privacy-policy">i termini e le condizioni</NuxtLink>.
+                    <NuxtLink class="text-gray-900 underline hover:text-gray-600" to="/privacy-policy">i termini e le condizioni</NuxtLink>.
                   </span>
                 </label>
               </div>
@@ -105,8 +105,8 @@
               <button
                   :disabled="sending || captchaAnswer !== a + b"
                   type="submit"
-                  class="block w-full rounded-md px-3.5 py-2.5 text-center text-sm font-semibold text-white shadow-sm focus-visible:outline-indigo-400"
-                  :class="captchaAnswer === a + b ? 'bg-indigo-400 hover:bg-indigo-500' : 'bg-gray-400 cursor-not-allowed'">
+                  class="block w-full rounded-md px-3.5 py-2.5 text-center text-sm font-semibold text-white shadow-sm focus-visible:outline-gray-700"
+                  :class="captchaAnswer === a + b ? 'bg-gray-700 hover:bg-gray-800' : 'bg-gray-400 cursor-not-allowed'">
                 <span v-if="!sending">Invia</span>
                 <span v-else>Invio…</span>
               </button>
