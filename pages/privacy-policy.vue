@@ -1,6 +1,6 @@
 <!-- pages/privacy-policy.vue -->
 <template>
-  <section class="bg-white px-4 sm:px-6 lg:px-12 py-16 lg:py-24">
+  <section class="bg-white px-4 sm:px-6 lg:px-12 pt-24 pb-16 lg:py-24">
     <div class="mx-auto max-w-3xl text-gray-700">
       <h1 class="text-4xl font-semibold tracking-tight text-gray-900 sm:text-5xl">
         Privacy Policy

@@ -53,6 +53,21 @@ function scrollToId(id: string) {
     document.getElementById(id)?.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth' })
   }
 }
+// Menu mobile: in home scorre alle sezioni, dalle altre pagine porta alla pagina giusta
+const mobileMenu = [
+  { id: 'home', name: 'home', to: '/', icon: HomeIcon },
+  { id: 'profilo', name: 'chi siamo', to: '/#profilo', icon: UsersIcon },
+  { id: 'progetti', name: 'progetti', to: '/projects', icon: FolderOpenIcon },
+  { id: 'press', name: 'press', to: '/articles', icon: FolderOpenIcon },
+  { id: 'formCont', name: 'contatti', to: '/#formCont', icon: ChatBubbleLeftIcon }
+]
+function onMobileItem(e: MouseEvent, id: string, close: () => void) {
+  close()
+  if (!isHome.value) return
+  e.preventDefault()
+  scrollToId(id)
+}
+
 function goHomeTop() {
   if (isHome.value) { scrollToId('home'); return }
   navigateTo('/')
@@ -67,7 +82,7 @@ function goHomeTop() {
   </a>
 
   <header>
-    <Disclosure as="nav" class="bg-white/50 backdrop-blur shadow fixed z-50 w-full" v-slot="{ open }" aria-label="menu principale" id="menu-principale">
+    <Disclosure as="nav" class="bg-white/50 backdrop-blur shadow fixed z-50 w-full" v-slot="{ open, close }" aria-label="menu principale" id="menu-principale">
       <div class="mx-auto px-4 sm:px-6 lg:px-8">
         <!-- ADD: relative per poter centrare i social con absolute -->
         <div class="relative flex justify-between h-16">
@@ -150,8 +165,17 @@ function goHomeTop() {
 
           <!-- mobile menu button -->
           <div class="-mr-2 flex items-center sm:hidden">
+            <NuxtLink
+                v-if="!isHome"
+                :to="isPrivacy ? '/#home' : isPress ? '/#press' : '/#progetti'"
+                class="inline-flex items-center justify-center p-2 rounded-md text-black hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-black"
+                aria-label="torna indietro"
+            >
+              <ArrowLeftIcon class="h-6 w-6" aria-hidden="true" />
+              <span class="sr-only">indietro</span>
+            </NuxtLink>
+
             <DisclosureButton
-                v-if="isHome"
                 id="toggle-menu-mobile"
                 class="inline-flex items-center justify-center p-2 rounded-md text-black hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-black"
                 :aria-controls="'mobile-menu'"
@@ -171,43 +195,25 @@ function goHomeTop() {
             </span>
               <XMarkIcon v-else class="h-6 w-6" aria-hidden="true" />
             </DisclosureButton>
-
-            <NuxtLink
-                v-else
-                :to="isPrivacy ? '/#home' : isPress ? '/#press' : '/#progetti'"
-                class="inline-flex items-center justify-center p-2 rounded-md text-black hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-black"
-                aria-label="torna indietro"
-            >
-              <ArrowLeftIcon class="h-6 w-6" aria-hidden="true" />
-              <span class="sr-only">indietro</span>
-            </NuxtLink>
           </div>
         </div>
       </div>
 
+      <!-- tocco fuori dal menu: si chiude -->
+      <div v-if="open" class="absolute inset-x-0 top-full h-screen sm:hidden" aria-hidden="true" @click="close()"></div>
+
       <!-- mobile panel -->
-      <DisclosurePanel class="sm:hidden" :id="'mobile-menu'" role="region" aria-label="menu mobile">
+      <DisclosurePanel class="relative sm:hidden" :id="'mobile-menu'" role="region" aria-label="menu mobile">
         <div class="bg-white/75 shadow">
-          <a href="#home" @click.prevent="scrollToId('home')"
-             class="w-full text-black flex items-center gap-2 px-4 py-3 border-b focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-black">
-            <HomeIcon class="h-6 w-6" aria-hidden="true" /> <span>home</span>
-          </a>
-          <a href="#profilo" @click.prevent="scrollToId('profilo')"
-             class="w-full text-black flex items-center gap-2 px-4 py-3 border-b focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-black">
-            <UsersIcon class="h-6 w-6" aria-hidden="true" /> <span>chi siamo</span>
-          </a>
-          <a href="#progetti" @click.prevent="scrollToId('progetti')"
-             class="w-full text-black flex items-center gap-2 px-4 py-3 border-b focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-black">
-            <FolderOpenIcon class="h-6 w-6" aria-hidden="true" /> <span>progetti</span>
-          </a>
-          <a href="#press" @click.prevent="scrollToId('press')"
-             class="w-full text-black flex items-center gap-2 px-4 py-3 border-b focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-black">
-            <FolderOpenIcon class="h-6 w-6" aria-hidden="true" /> <span>press</span>
-          </a>
-          <a href="#formCont" @click.prevent="scrollToId('formCont')"
-             class="w-full text-black flex items-center gap-2 px-4 py-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-black">
-            <ChatBubbleLeftIcon class="h-6 w-6" aria-hidden="true" /> <span>contatti</span>
-          </a>
+          <NuxtLink
+              v-for="item in mobileMenu"
+              :key="item.id"
+              :to="isHome ? `/#${item.id}` : item.to"
+              @click.capture="onMobileItem($event, item.id, close)"
+              class="w-full text-black flex items-center gap-2 px-4 py-3 border-b last:border-b-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-black"
+          >
+            <component :is="item.icon" class="h-6 w-6" aria-hidden="true" /> <span>{{ item.name }}</span>
+          </NuxtLink>
         </div>
       </DisclosurePanel>
     </Disclosure>

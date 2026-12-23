@@ -8,7 +8,7 @@
               id="features-heading"
               class="text-xl text-left leading-10 mx-auto max-w-full pb-2 font-medium tracking-tight text-gray-400 sm:text-xl"
           >
-            ' CASA RIVOLI ' è su 100 IDEE PER RISTRUTTURARE, Luglio 2022
+            ' CASA GRAMSCI ' è su COSE DI CASA, Agosto 2022
           </h1>
         </div>
 
