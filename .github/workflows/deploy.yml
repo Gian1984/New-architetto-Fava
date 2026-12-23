@@ -46,7 +46,9 @@ jobs:
 
       # Nothing is ever deleted on the server. Assets go first, pages last,
       # so a page never points to a file that is not there yet.
+      # One connection only: parallel ones hang on this server.
       - name: Upload over FTPS
+        timeout-minutes: 10
         env:
           FTP_HOST: ${{ secrets.FTP_HOST }}
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
@@ -63,9 +65,9 @@ jobs:
           set net:timeout 30
           set net:max-retries 3
           open --env-password -u "$FTP_USERNAME" "ftp://$FTP_HOST"
-          mirror -R --ignore-time --parallel=3 .output/public/img img
-          mirror -R --parallel=3 .output/public/_nuxt _nuxt
-          mirror -R --parallel=3 --exclude ^img/ --exclude ^_nuxt/ .output/public .
+          mirror -R --verbose --ignore-time .output/public/img img
+          mirror -R --verbose .output/public/_nuxt _nuxt
+          mirror -R --verbose --exclude ^img/ --exclude ^_nuxt/ .output/public .
           bye
           EOF
           lftp -f "$RUNNER_TEMP/deploy.lftp"
