@@ -32,7 +32,7 @@ jobs:
         id: photos
         with:
           path: public/img/_opt
-          key: photos-${{ hashFiles('scripts/images.mjs', 'public/img/**', '!public/img/_opt/**') }}
+          key: photos-${{ hashFiles('scripts/images.mjs', 'components/**', 'pages/**', 'utils/**', 'layouts/**', 'photos/**') }}
       - if: steps.photos.outputs.cache-hit == 'true'
         run: find public/img/_opt -type f -exec touch {} +
 

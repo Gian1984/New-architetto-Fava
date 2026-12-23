@@ -239,7 +239,7 @@ import SectionCover from '~/components/sections/SectionCover.vue'
 import { publicProjects } from '~/utils/projectRegistry'
 import { publicArticles } from '~/utils/articleRegistry'
 import { imageAlts } from '~/utils/imageAlts'
-import { coverSizes } from '~/utils/photo'
+import { coverSizes, photoFull } from '~/utils/photo'
 
 const HERO = '/img/PaintIt/SantAmbrogio_21bis.webp'
 const gallery = [
@@ -294,8 +294,8 @@ usePageSeo({
       name: SITE_NAME,
       description: 'Studio di architettura con sede a Torino: interior design, recupero dell’esistente, arredi su misura e nuove costruzioni.',
       url: page('/'),
-      logo: abs('/img/logo_black.png'),
-      image: abs('/img/PaintIt/SantAmbrogio_01b.webp'),
+      logo: abs(photoFull('/img/logo_black.png')),
+      image: abs(photoFull('/img/PaintIt/SantAmbrogio_01b.webp')),
       telephone: BUSINESS.phone,
       email: BUSINESS.email,
       vatID: `IT${BUSINESS.vat}`,
