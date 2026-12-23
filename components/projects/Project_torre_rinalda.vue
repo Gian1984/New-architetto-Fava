@@ -1,6 +1,6 @@
 <template>
   <div class="bg-white mb-6">
-    <main class="pt-20 max-w-full mx-auto px-4 sm:pb-12 sm:px-6 lg:max-w-full lg:pt-24 lg:px-8">
+    <div class="pt-20 max-w-full mx-auto px-4 sm:pb-12 sm:px-6 lg:max-w-full lg:pt-24 lg:px-8">
       <div class="lg:grid lg:grid-cols-12 lg:auto-rows-min lg:gap-x-8">
 
         <!-- Titoli mobile -->
@@ -11,24 +11,7 @@
         <!-- Galleria -->
         <div class="lg:mt-0 lg:col-start-1 lg:col-span-8 lg:mr-32 lg:row-start-1 lg:row-span-3">
           <div class="grid grid-cols-1 lg:grid-cols-1 lg:gap-8 mt-3">
-            <div v-for="image in product.images" :key="image.id">
-              <a
-                  :href="image.imageSrc"
-                  data-fancybox="gallery-project"
-                  :data-caption="image.imageAlt"
-              >
-                <img
-                    :src="image.imageSrc"
-                    :alt="image.imageAlt"
-                    :class="[
-                    image.primary ? 'lg:col-span-2 lg:row-span-2' : 'hidden lg:block',
-                    'w-full mt-3 hover:opacity-75'
-                  ]"
-                    width="1200" height="800"
-                    loading="lazy" decoding="async"
-                />
-              </a>
-            </div>
+            <ProjectPhoto v-for="(image, i) in product.images" :key="image.id" :image="image" :eager="i === 0" />
           </div>
         </div>
 
@@ -40,7 +23,7 @@
 
           <div class="mt-10">
             <h2 class="text-lg font-medium text-gray-900 mt-10">Descrizione</h2>
-            <div class="mt-4 prose prose-sm text-gray-600 max-w-none" v-html="product.description" />
+            <div class="mt-4 prose prose-sm text-gray-600 max-w-none" lang="en" v-html="product.description" />
           </div>
 
           <div class="mt-8 border-t border-gray-200 pt-8">
@@ -54,13 +37,11 @@
         </div>
 
       </div>
-    </main>
+    </div>
   </div>
 </template>
 
 <script setup lang="ts">
-import { onBeforeUnmount } from 'vue'
-const { $fancybox } = useNuxtApp()
 
 type ProjectImage = {
   id: number
@@ -108,8 +89,4 @@ const product: ProjectView = {
   ]
 }
 
-// pulizia Fancybox quando si lascia la pagina
-onBeforeUnmount(() => {
-  try { $fancybox?.destroy() } catch {}
-})
 </script>

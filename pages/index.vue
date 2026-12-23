@@ -2,18 +2,17 @@
 <template>
     <!-- HERO -->
     <div id="home" class="relative min-h-screen bg-white">
-      <transition appear @before-enter="beforeEnter" @enter="enter">
-        <div class="one-child">
+        <div class="hero-fade">
           <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gray-100" />
           <div class="mx-auto">
             <div class="relative shadow-xl sm:overflow-hidden min-h-screen">
               <div class="absolute inset-0">
-                <img
-                    class="w-full h-full object-cover"
-                    src="/img/PaintIt/SantAmbrogio_21bis.webp"
-                    alt="Progetto Paint It Black"
-                    loading="eager"
-                    decoding="async"
+                <SiteImage
+                    class="hero-photo w-full h-full object-cover"
+                    :src="HERO"
+                    :alt="imageAlts[HERO]"
+                    :sizes="coverSizes(HERO)"
+                    eager
                 />
               </div>
 
@@ -21,7 +20,7 @@
               <div class="relative min-h-screen px-4 sm:px-6 lg:px-8">
                 <div class="pt-10 sm:pt-14 flex justify-center">
                   <h1 class="text-center text-xl text-black lg:mb-10 py-20">
-                    ARCHITETTURA<span class="text-white">&</span>INTERIOR DESIGN
+                    ARCHITETTURA<span class="text-white">&</span>INTERIOR DESIGN<span class="sr-only"> a Torino</span>
                   </h1>
                 </div>
 
@@ -54,7 +53,6 @@
             </div>
           </div>
         </div>
-      </transition>
     </div>
 
 
@@ -67,6 +65,7 @@
     />
     <SectionCover
         img="/img/PRO_7700.webp"
+        alt="Casa Rivoli: soggiorno con poltrone verdi, camino e parquet in rovere sbiancato"
         pretitle="FOCUS ON:"
         title="CASA RIVOLI"
         text="Il contrasto bianco e legno diventa il segno di continuità degli ambienti."
@@ -74,6 +73,7 @@
     />
     <SectionCover
         img="/img/PRO_7942.webp"
+        alt="Uffici Telecontrol a Rivoli: corridoio con pannelli in lamiera forata"
         title="IL PROGETTO DEGLI SPAZI"
         text="Progettiamo spazi dalla forte identità coniugando estetica ed esigenze del cliente."
         :to="`/projects/sala-centrale-operativa-telecontrol`"
@@ -86,6 +86,7 @@
     />
     <SectionCover
         img="/img/foto-LORA.webp"
+        alt="Interni del locale L'Oragiusta a Moncalieri"
         title="LA CURA DEL DETTAGLIO"
         text="Disegniamo arredi personalizzati studiando ogni particolare."
         :to="`/projects/oragiusta-moncalieri`"
@@ -107,7 +108,7 @@
           <ul role="list" class="space-y-4 sm:grid sm:grid-cols-2 sm:gap-6 sm:space-y-0 lg:grid-cols-2 lg:gap-24">
             <li v-for="person in team" :key="person.name" class="py-10 px-6 bg-gray-200 text-center xl:px-10 xl:text-left">
               <div class="space-y-6 xl:space-y-10">
-                <img class="mx-auto h-56 w-56 xl:w-80 xl:h-80 object-cover" :src="person.imageSrc" :alt="person.imageAlt" loading="lazy" />
+                <SiteImage class="mx-auto h-56 w-56 xl:w-80 xl:h-80 object-cover" :src="person.imageSrc" :alt="person.imageAlt" sizes="480px" />
                 <div class="space-y-2 xl:flex xl:items-center xl:justify-between">
                   <div class="font-medium text-lg leading-6 space-y-1">
                     <h3 class="text-xl text-black">{{ person.name }}</h3>
@@ -149,12 +150,11 @@
             <NuxtLink :to="`/projects/${p.slug}`">
               <!-- RATIO 4:3 -->
               <div class="relative w-full overflow-hidden group-hover:opacity-80" style="padding-bottom:75%">
-                <img
+                <SiteImage
                     :src="p.cover"
-                    :alt="p.title"
+                    :alt="imageAlts[p.cover] ?? p.title"
                     class="absolute inset-0 h-full w-full object-center object-cover"
-                    loading="lazy"
-                    decoding="async"
+                    sizes="(min-width: 640px) 32vw, 100vw"
                 />
               </div>
             </NuxtLink>
@@ -178,12 +178,10 @@
     </div>
 
     <div class="bg-white relative overflow-hidden">
-      <div class="gallery-wrap" style="background-image: url('/img/PRO_7711.jpg');">
-        <div class="item" style="background-image: url('/img/loragiusta/foto-3-scaled.jpg');"></div>
-        <div class="item" style="background-image: url('/img/PRO_7701.jpg');"></div>
-        <div class="item" style="background-image: url('/img/PRO_7943.jpg');"></div>
-        <div class="item" style="background-image: url('/img/loragiusta/foto-2-scaled.jpg');"></div>
-        <div class="item" style="background-image: url('/img/casagramsci/11.webp');"></div>
+      <div class="gallery-wrap">
+        <div v-for="src in gallery" :key="src" class="item">
+          <SiteImage class="h-full w-full object-cover" :src="src" :alt="imageAlts[src] ?? ''" sizes="(max-width: 736px) 100vw, max(65vw, 105vh)" />
+        </div>
       </div>
     </div>
 
@@ -203,12 +201,11 @@
                 <div class="center">
                   <div class="page">
                     <NuxtLink :to="`/articles/${a.slug}`">
-                      <img
+                      <SiteImage
                           class="mx-auto h-auto w-52 xl:w-52 xl:h-auto shadow"
                           :src="a.cover"
                           :alt="a.title"
-                          loading="lazy"
-                          decoding="async"
+                          sizes="208px"
                       />
                     </NuxtLink>
                   </div>
@@ -237,84 +234,23 @@
 </template>
 
 <script setup lang="ts">
-import { ref } from 'vue'
 import ContactForm from '~/components/forms/ContactForm.vue'
 import SectionCover from '~/components/sections/SectionCover.vue'
 import { publicProjects } from '~/utils/projectRegistry'
 import { publicArticles } from '~/utils/articleRegistry'
-import { useSeoMeta, useHead } from '#imports'
-import { useRuntimeConfig } from '#imports'
+import { imageAlts } from '~/utils/imageAlts'
+import { coverSizes } from '~/utils/photo'
 
-const config = useRuntimeConfig()
-const SITE_NAME = 'Claudio Fava Architetto'
-const SITE_URL  = config.public.siteUrl || 'https://www.favaclaudio.com'
-const OG_IMAGE  = `${SITE_URL}/img/PaintIt/SantAmbrogio_01b.webp`
-const SITE_DESC = 'Studio di architettura a Torino: progetti su misura tra interior design, ristrutturazioni, retail e concept.'
+const HERO = '/img/PaintIt/SantAmbrogio_21bis.webp'
+const gallery = [
+  '/img/loragiusta/foto-3-scaled.jpg',
+  '/img/PRO_7701.jpg',
+  '/img/PRO_7943.jpg',
+  '/img/loragiusta/foto-2-scaled.jpg',
+  '/img/casagramsci/11.webp'
+]
 
-useSeoMeta({
-  title: `${SITE_NAME} — Architettura & Interior Design`,
-  description: SITE_DESC,
-  ogTitle: `${SITE_NAME} — Architettura & Interior Design`,
-  ogDescription: SITE_DESC,
-  ogType: 'website',
-  ogUrl: SITE_URL,
-  ogImage: OG_IMAGE,
-  ogImageWidth: '1200',
-  ogImageHeight: '630',
-  twitterCard: 'summary_large_image',
-  twitterTitle: `${SITE_NAME} — Architettura & Interior Design`,
-  twitterDescription: SITE_DESC,
-  twitterImage: OG_IMAGE,
-  robots: 'index, follow',
-})
-
-useHead({
-  link: [
-    { rel: 'canonical', href: SITE_URL },
-    { rel: 'icon', href: '/favicon.ico' },
-    { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' },
-  ],
-  meta: [
-    { name: 'keywords', content: 'architettura, interior design, ristrutturazioni, Torino, arredi su misura, retail, concorsi' },
-  ],
-  // JSON-LD con `children` (evita TS error)
-  script: [
-    {
-      type: 'application/ld+json',
-      children: JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'WebSite',
-        name: SITE_NAME,
-        url: SITE_URL,
-        potentialAction: {
-          '@type': 'SearchAction',
-          target: `${SITE_URL}/search?q={search_term_string}`,
-          'query-input': 'required name=search_term_string'
-        }
-      }),
-    },
-    {
-      type: 'application/ld+json',
-      children: JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'Organization',
-        name: SITE_NAME,
-        url: SITE_URL,
-        logo: `${SITE_URL}/img/logo_black.png`,
-        sameAs: [
-          'https://www.facebook.com/search/top?q=claudiofava.arch',
-          'https://www.instagram.com/claudiofava.arch/',
-          'https://www.pinterest.it/cfava1949/'
-        ]
-      }),
-    },
-  ] as any,
-})
-// ---------------------------------------------------------------------------
-
-// plugin injections
-const { $gsap } = useNuxtApp()
-const gsap = $gsap as any
+const { abs, page, orgId } = useSite()
 
 // registri
 const projects = publicProjects()
@@ -324,12 +260,12 @@ const articles = publicArticles()
 type TeamMember = {
   name: string; role: string; imageSrc: string; imageAlt: string; description: string; linkedinUrl: string
 }
-const team = ref<TeamMember[]>([
+const team: TeamMember[] = [
   {
     name: 'Claudio Fava',
     role: 'Architetto',
     imageSrc: '/img/2013-07-16-B-N-low.jpg',
-    imageAlt: 'Claudio Fava Foto',
+    imageAlt: 'Ritratto dell’architetto Claudio Fava',
     description:
         'Nasce a Torino nel 1984. Si laurea presso la Facoltà di Architettura del Politecnico di Torino nel 2010, dopo un tirocinio presso lo studio milanese Claudio Bellini Design+Design. Inizia il suo percorso, collaborando con lo Studio Neirotti di Vinovo e lo studio LSB architetti associati per cui lavora in pianta stabile per due anni e dove ha modo di accrescere le proprie conoscenze lavorando su progetti in diversi ambiti. Nel 2014 inizia la sua attività da libero professionista, iniziando importanti collaborazioni con arch. Giorgio Fava, arch. Paolo Neirotti e Sceg Architetti.',
     linkedinUrl: 'https://www.linkedin.com/in/claudio-fava-7ab95015/'
@@ -338,60 +274,50 @@ const team = ref<TeamMember[]>([
     name: 'Giorgio Fava',
     role: 'Architetto',
     imageSrc: '/img/giocut.jpg',
-    imageAlt: 'Giorgio Fava Foto',
+    imageAlt: 'Ritratto dell’architetto Giorgio Fava',
     description:
         'Laureato presso la Facoltà di Architettura del Politecnico di Torino, sperimenta esperienze lavorative diverse in ambito teatrale ed artistico presso Teatro Regio di Torino, Steve McCurry Studio di New York, MOdenArte Gallery di Boca Raton, Florida. Dal 2007 lavora in pianta stabile presso Cantieri Navali Sanlorenzo prima come architetto di commessa e dal 2014 come Project Manager per il design di interni di motor yachts dai 30 ai 40 metri.',
     linkedinUrl: 'https://www.linkedin.com/in/giorgio-fava-5730b234/'
   }
-])
+]
 
-// transizioni
-function beforeEnter(el: Element) {
-  // prima dell’entrata: nascondo tutto
-  (el as HTMLElement).style.opacity = '0'
-}
-
-function enter(el: Element, done: () => void) {
-  const img = (el as HTMLElement).querySelector('img')
-  const gsap = $gsap as any
-
-  gsap.set(img, { opacity: 0, scale: 1.05, filter: 'blur(6px)' })
-
-  // ✅ Se è già caricata, mostra subito
-  if (img?.complete) {
-    gsap.to(img, {
-      opacity: 1,
-      scale: 1,
-      filter: 'blur(0px)',
-      duration: 1.5,
-      ease: 'power2.out'
-    })
-  } else {
-    img?.addEventListener('load', () => {
-      gsap.to(img, {
-        opacity: 1,
-        scale: 1,
-        filter: 'blur(0px)',
-        duration: 1.5,
-        ease: 'power2.out'
-      })
-    })
-  }
-
-  // Fade del blocco hero
-  gsap.to(el, {
-    opacity: 1,
-    duration: 1.5,
-    ease: 'power2.out',
-    onComplete: done
-  })
-}
-
-
+usePageSeo({
+  title: 'Claudio Fava Architetto a Torino — Ristrutturazioni e Interior Design',
+  description: 'Studio di architettura a Torino: ristrutturazioni, interior design e arredi su misura per case, uffici e locali. Richiedi una consulenza gratuita.',
+  path: '/',
+  image: '/img/PaintIt/SantAmbrogio_01b.webp',
+  graph: [
+    { '@type': 'WebSite', '@id': `${page('/')}#website`, name: SITE_NAME, url: page('/'), inLanguage: 'it-IT', publisher: { '@id': orgId } },
+    {
+      '@type': 'ProfessionalService',
+      '@id': orgId,
+      name: SITE_NAME,
+      description: 'Studio di architettura con sede a Torino: interior design, recupero dell’esistente, arredi su misura e nuove costruzioni.',
+      url: page('/'),
+      logo: abs('/img/logo_black.png'),
+      image: abs('/img/PaintIt/SantAmbrogio_01b.webp'),
+      telephone: BUSINESS.phone,
+      email: BUSINESS.email,
+      vatID: `IT${BUSINESS.vat}`,
+      address: { '@type': 'PostalAddress', streetAddress: BUSINESS.street, postalCode: BUSINESS.postalCode, addressLocality: BUSINESS.city, addressRegion: 'TO', addressCountry: 'IT' },
+      areaServed: { '@type': 'AdministrativeArea', name: 'Città metropolitana di Torino' },
+      knowsAbout: ['Ristrutturazioni', 'Interior design', 'Arredi su misura', 'Recupero edilizio', 'Retail design'],
+      founder: {
+        '@type': 'Person',
+        name: 'Claudio Fava',
+        jobTitle: 'Architetto',
+        alumniOf: { '@type': 'CollegeOrUniversity', name: 'Politecnico di Torino' },
+        sameAs: 'https://www.linkedin.com/in/claudio-fava-7ab95015/'
+      },
+      sameAs: [BUSINESS.facebook, BUSINESS.instagram, BUSINESS.pinterest]
+    }
+  ]
+})
 
 // helper
 function scrollToId(id: string) {
-  if (import.meta.client) document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
+  const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  document.getElementById(id)?.scrollIntoView({ behavior: calm ? 'auto' : 'smooth' })
 }
 </script>
 
@@ -401,9 +327,17 @@ function scrollToId(id: string) {
 #home {
   isolation: isolate; /* forza il contesto di stacking */
 }
-.spacing { padding-bottom: 20px; }
+/* Dissolvenza iniziale. Parte da .01 e non da 0 così il browser considera la foto già visibile */
+.hero-fade { animation: hero-fade 1.5s cubic-bezier(.215,.61,.355,1) both; }
+.hero-photo { animation: hero-photo 1.5s cubic-bezier(.215,.61,.355,1) both; }
+@keyframes hero-fade { from { opacity:.01; } }
+@keyframes hero-photo { from { transform:scale(1.05); filter:blur(6px); } }
+@media (prefers-reduced-motion: reduce){
+  .hero-fade, .hero-photo { animation:none; }
+  .item { transition:none; }
+}
 .gallery-wrap { display:flex; flex-direction:row; width:100%; height:70vh; }
-.item { flex:1; height:100%; background-position:center; background-size:cover; transition:flex .8s ease; }
+.item { flex:1; min-width:0; min-height:0; height:100%; overflow:hidden; transition:flex .8s ease; }
 .item:hover { flex:7; }
 @media (max-width: 736px){
   .gallery-wrap { flex-direction:column; }

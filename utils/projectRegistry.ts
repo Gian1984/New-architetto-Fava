@@ -38,7 +38,7 @@ export const tools: Record<string, Tool> = {
         component: () =>
             import('~/components/projects/Project_paint_it_black.vue') as Promise<{ default: DefineComponent }>,
         seo: {
-            title: 'Paint it black – Progetto residenziale a Viareggio',
+            title: 'Paint It Black: ristrutturazione appartamento a Viareggio | Claudio Fava Architetto',
             description:
                 'Rinnovo con layout aperto: isola in listelli di legno nero, boiserie su misura e bagno in resina nera. Viareggio (LU), 2023.',
             ogImage: '/img/PaintIt/SantAmbrogio_21bis.webp',
@@ -76,7 +76,7 @@ export const tools: Record<string, Tool> = {
         component: () =>
             import('~/components/projects/Project_dante.vue') as Promise<{ default: DefineComponent }>,
         seo: {
-            title: 'DANTE – Residenza a Torino',
+            title: 'Casa Dante: ristrutturazione appartamento a Torino | Claudio Fava Architetto',
             description:
                 'Open space con arredi su misura: blocco cucina/TV/stereo/vinili, linee continue e materiali coordinati. Torino (TO), 2023.',
             ogImage: '/img/dante/PR_R0550 copy-min.webp',
@@ -118,7 +118,7 @@ export const tools: Record<string, Tool> = {
         component: () =>
             import('~/components/projects/Project_torre_rinalda.vue') as Promise<{ default: DefineComponent }>,
         seo: {
-            title: 'TORRE RINALDA – International Architecture Competition',
+            title: 'Torre Rinalda: concorso di architettura a Lecce | Claudio Fava Architetto',
             description:
                 'Viewpoint tower in legno con nucleo in X-Lam e telaio esterno portante. Accessi leggeri, paesaggio preservato. Lecce (LE), 2023.',
             ogImage: '/img/torre/01-min.webp',
@@ -155,7 +155,7 @@ export const tools: Record<string, Tool> = {
         component: () =>
             import('~/components/projects/Project_casa_gramsci.vue') as Promise<{ default: DefineComponent }>,
         seo: {
-            title: 'CASA GRAMSCI – Residenziale a Condove',
+            title: 'Casa Gramsci: ristrutturazione di 55 mq a Condove (TO) | Claudio Fava Architetto',
             description:
                 'Open space con boiserie a nastro, rovere “nordico”, bagno a zone e pozzo di luce. Condove (TO), 2022.',
             ogImage: '/img/casagramsci/01.webp',
@@ -192,7 +192,7 @@ export const tools: Record<string, Tool> = {
         component: () =>
             import('~/components/projects/Project_flush_house.vue') as Promise<{ default: DefineComponent }>,
         seo: {
-            title: 'FLUSH HOUSE – Concorso Rasoparete (2020)',
+            title: 'Flush House: casa-studio per il concorso Rasoparete | Claudio Fava Architetto',
             description:
                 'Proposta per il concorso “Lo spazio abitativo del terzo millennio”: scala filtro, arredi raso-muro, parete vetrata scorrevole e pannelli frangisole.',
             ogImage: '/img/rasoparete/vista-03-1-scaled.jpg',
@@ -228,7 +228,7 @@ export const tools: Record<string, Tool> = {
         component: () =>
             import('~/components/projects/Project_oragiusta_moncalieri.vue') as Promise<{ default: DefineComponent }>,
         seo: {
-            title: "L'Oragiusta Moncalieri – Interior per locale",
+            title: "L'Oragiusta: interior design di un locale a Moncalieri | Claudio Fava Architetto",
             description:
                 "Bancone a contrasto, atmosfere calde e cella della birra esposta all’ingresso. Moncalieri (TO), 2020.",
             ogImage: '/img/loragiusta/foto-3-scaled.jpg',
@@ -265,7 +265,7 @@ export const tools: Record<string, Tool> = {
         component: () =>
             import('~/components/projects/Project_vivere_20mq.vue') as Promise<{ default: DefineComponent }>,
         seo: {
-            title: 'Vivere in 20 mq – Mini appartamento flessibile',
+            title: 'Vivere in 20 mq: mini appartamento con arredi su misura | Claudio Fava Architetto',
             description:
                 'Due strategie di layout (letto rialzato o a scomparsa) per ottenere funzionalità e comfort in soli 20 m². Rivalta di Torino (TO), 2020.',
             ogImage: '/img/vivere20metri/01-scaled.jpg',
@@ -302,7 +302,7 @@ export const tools: Record<string, Tool> = {
         component: () =>
             import('~/components/projects/Project_telecontrol.vue') as Promise<{ default: DefineComponent }>,
         seo: {
-            title: 'Sala Congressi Telecontrol – Spazio polifunzionale a Rivoli',
+            title: 'Sala Congressi Telecontrol: spazio polifunzionale a Rivoli | Claudio Fava Architetto',
             description:
                 'Progetto di sala congressi flessibile con scatolari metallici sospesi e pareti a soffietto. Rivoli (TO), 2016.',
             ogImage: '/img/vista-01.jpg',
@@ -339,7 +339,7 @@ export const tools: Record<string, Tool> = {
         component: () =>
             import('~/components/projects/Project_casa_nel_parco.vue') as Promise<{ default: DefineComponent }>,
         seo: {
-            title: 'Casa nel Parco – Ristrutturazione ex fienile a Rivalta',
+            title: 'Casa nel Parco: recupero di un ex fienile a Rivalta (TO) | Claudio Fava Architetto',
             description:
                 'Residenza ottenuta dal recupero di un fienile: elementi storici preservati, nuove aperture e spazio a doppia altezza. Rivalta di Torino, 2016.',
             ogImage: '/img/vista-esterna-01.jpg',
@@ -376,7 +376,7 @@ export const tools: Record<string, Tool> = {
         component: () =>
             import('~/components/projects/Project_villa_perrault.vue') as Promise<{ default: DefineComponent }>,
         seo: {
-            title: 'Villa Perrault – Interior in villa storica a Rivoli',
+            title: 'Villa Perrault: interni di una villa storica a Rivoli | Claudio Fava Architetto',
             description:
                 'Progetto d’interni in villa seicentesca: linguaggio contemporaneo in dialogo con muri portanti e soffitti cassettonati. Rivoli (TO), 2018.',
             ogImage: '/img/villaperrault/vista-01-scaled.jpg',
@@ -413,7 +413,7 @@ export const tools: Record<string, Tool> = {
         component: () =>
             import('~/components/projects/Project_casa_rivoli.vue') as Promise<{ default: DefineComponent }>,
         seo: {
-            title: 'Casa Rivoli – Residenziale a Rivoli (TO)',
+            title: 'Casa Rivoli: ristrutturazione e arredi su misura a Rivoli | Claudio Fava Architetto',
             description:
                 'Interni con parquet in rovere sbiancato, arredi su misura e cucina con isola in Carrara. Rivoli (TO), 2016.',
             ogImage: '/img/PRO_7700.jpg',
@@ -450,7 +450,7 @@ export const tools: Record<string, Tool> = {
         component: () =>
             import('~/components/projects/Project_centrale_operativa_telecontrol.vue') as Promise<{ default: DefineComponent }>,
         seo: {
-            title: 'Centrale Operativa Telecontrol – Uffici a Rivoli (TO)',
+            title: 'Centrale Operativa Telecontrol: progetto uffici a Rivoli | Claudio Fava Architetto',
             description:
                 'Riprogettazione di spazi direzionali con uffici trasparenti e percorsi distinti. Rivoli (TO), 2014.',
             ogImage: '/img/PRO_7942.jpg',

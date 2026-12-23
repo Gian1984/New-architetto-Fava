@@ -1,36 +1,18 @@
-// plugins/fancybox.client.ts
-import { Fancybox } from '@fancyapps/ui'
+// La galleria si carica quando il browser è libero, per non rallentare la pagina.
+// Il bind è unico e delegato: vale anche per le foto delle pagine aperte in seguito.
+export default defineNuxtPlugin((nuxtApp) => {
+    let fancybox: { close: () => void } | undefined
 
-export default defineNuxtPlugin(() => {
-    // Siamo sicuramente lato client grazie al suffisso .client.ts
-
-    const router = useRouter()
-
-    const rebind = () => {
-        try {
-            Fancybox.destroy()
-        } catch { /* ignore */ }
-
-        // Se vuoi evitare errori TS usa il cast a any sulle opzioni
-        Fancybox.bind('[data-fancybox]', {
-            groupAll: true,
-            hideScrollbar: false,
-            // thumbs: { autoStart: false },
-        } as any)
-    }
-
-    // Primo bind quando l’app è pronta (dopo il primo render)
-    queueMicrotask(rebind)
-
-    // Re-bind ad ogni cambio di route (dopo l'aggiornamento del DOM)
-    router.afterEach(() => {
-        setTimeout(rebind, 0)
+    nuxtApp.hook('app:mounted', () => {
+        onNuxtReady(async () => {
+            const [{ Fancybox }] = await Promise.all([
+                import('@fancyapps/ui'),
+                import('@fancyapps/ui/dist/fancybox/fancybox.css')
+            ])
+            Fancybox.bind('[data-fancybox]', { groupAll: true, hideScrollbar: false } as any)
+            fancybox = Fancybox
+        })
     })
 
-    // Espone $fancybox in app (useNuxtApp().$fancybox)
-    return {
-        provide: {
-            fancybox: Fancybox
-        }
-    }
+    useRouter().beforeEach(() => { fancybox?.close() })
 })

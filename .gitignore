@@ -17,3 +17,6 @@ logs
 .DS_Store
 .fleet
 .idea
+
+# Foto ridimensionate, create da scripts/images.mjs
+public/img/_opt

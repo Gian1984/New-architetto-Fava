@@ -26,7 +26,7 @@
 
                 <!-- Fancybox opener (copertina) -->
                 <a
-                    href="/img/pubblicazioni/cosedicasa_luglio2022/copertina_cose.webp"
+                    :href="photoFull('/img/pubblicazioni/cosedicasa_luglio2022/copertina_cose.webp')"
                     data-fancybox="gallery-cdc"
                     data-caption="Cose di Casa — 8 Agosto 2022 (Copertina)"
                     class="hover:text-indigo-500 flex items-center gap-2 my-10"
@@ -40,11 +40,12 @@
               <div class="mt-10 space-y-16 border-t border-gray-200 pt-10 sm:mt-16 sm:pt-16">
                 <div class="overflow-hidden object-cover object-center mx-auto">
                   <a
-                      href="/img/pubblicazioni/cosedicasa_luglio2022/cosedicasa_luglio2022_1.webp"
+                      :href="photoFull('/img/pubblicazioni/cosedicasa_luglio2022/cosedicasa_luglio2022_1.webp')"
                       data-fancybox="gallery-cdc"
                       data-caption="55 mq luminosi e su misura"
                   >
-                    <img
+                    <SiteImage
+                        sizes="(min-width: 1024px) 90vw, 100vw"
                         src="/img/pubblicazioni/cosedicasa_luglio2022/cosedicasa_luglio2022_1.webp"
                         alt="55 mq luminosi e su misura"
                         class="aspect-w-5 aspect-h-2 object-cover object-center"
@@ -55,11 +56,12 @@
 
                 <div class="overflow-hidden object-cover object-center mx-auto">
                   <a
-                      href="/img/pubblicazioni/cosedicasa_luglio2022/cosedicasa_luglio2022_2.webp"
+                      :href="photoFull('/img/pubblicazioni/cosedicasa_luglio2022/cosedicasa_luglio2022_2.webp')"
                       data-fancybox="gallery-cdc"
                       data-caption="Pura versatilità"
                   >
-                    <img
+                    <SiteImage
+                        sizes="(min-width: 1024px) 90vw, 100vw"
                         src="/img/pubblicazioni/cosedicasa_luglio2022/cosedicasa_luglio2022_2.webp"
                         alt="Pura versatilità"
                         class="aspect-w-5 aspect-h-2 object-cover object-center"
@@ -70,11 +72,12 @@
 
                 <div class="overflow-hidden object-cover object-center mx-auto">
                   <a
-                      href="/img/pubblicazioni/cosedicasa_luglio2022/cosedicasa_luglio2022_3.webp"
+                      :href="photoFull('/img/pubblicazioni/cosedicasa_luglio2022/cosedicasa_luglio2022_3.webp')"
                       data-fancybox="gallery-cdc"
                       data-caption="Fresca e naturale"
                   >
-                    <img
+                    <SiteImage
+                        sizes="(min-width: 1024px) 90vw, 100vw"
                         src="/img/pubblicazioni/cosedicasa_luglio2022/cosedicasa_luglio2022_3.webp"
                         alt="Fresca e naturale"
                         class="aspect-w-5 aspect-h-2 object-cover object-center"
@@ -85,11 +88,12 @@
 
                 <div class="overflow-hidden object-cover object-center mx-auto">
                   <a
-                      href="/img/pubblicazioni/cosedicasa_luglio2022/cosedicasa_luglio2022_4.webp"
+                      :href="photoFull('/img/pubblicazioni/cosedicasa_luglio2022/cosedicasa_luglio2022_4.webp')"
                       data-fancybox="gallery-cdc"
                       data-caption="Complice la luce"
                   >
-                    <img
+                    <SiteImage
+                        sizes="(min-width: 1024px) 90vw, 100vw"
                         src="/img/pubblicazioni/cosedicasa_luglio2022/cosedicasa_luglio2022_4.webp"
                         alt="Complice la luce"
                         class="aspect-w-5 aspect-h-2 object-cover object-center"

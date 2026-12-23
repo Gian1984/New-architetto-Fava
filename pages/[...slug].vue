@@ -1,13 +1,11 @@
 <!-- pages/[...slug].vue -->
 <template>
-  <main class="relative isolate min-h-screen flex flex-col justify-center items-center text-center bg-black">
+  <div class="relative isolate min-h-screen flex flex-col justify-center items-center text-center bg-black">
     <!-- Immagine di sfondo presa dal tuo sito -->
-    <img
+    <SiteImage
         src="/img/PaintIt/SantAmbrogio_21bis.webp"
-        alt="Progetto architettonico - Claudio Fava"
+        alt=""
         class="absolute inset-0 -z-10 w-full h-full object-cover object-center opacity-50"
-        loading="lazy"
-        decoding="async"
     />
 
     <div class="relative z-10 px-6 py-24 sm:py-40 max-w-3xl mx-auto">
@@ -29,13 +27,12 @@
         </NuxtLink>
       </div>
     </div>
-  </main>
+  </div>
 </template>
 
 <script setup lang="ts">
 import { useHead } from '#imports'
 
-const SITE_NAME = 'Claudio Fava Architetto'
 const SITE_URL = 'https://www.favaclaudio.com'
 
 useHead({

@@ -82,7 +82,7 @@
               </div>
 
               <div class="sm:col-span-2">
-                <label for="captcha" class="block text-sm font-light text-gray-900">CAPTCHA verification: 6 + 6 = ?</label>
+                <label for="captcha" class="block text-sm font-light text-gray-900">Verifica antispam: {{ a }} + {{ b }} = ?</label>
                 <div class="mt-2.5">
                   <input v-model="captchaAnswer" type="number" id="captcha" name="captcha"
                          class="block w-full rounded-md bg-white px-3.5 py-2 text-base text-gray-900 border focus:outline-indigo-400" />
@@ -103,10 +103,10 @@
 
             <div class="mt-10">
               <button
-                  :disabled="sending || captchaAnswer !== 12"
+                  :disabled="sending || captchaAnswer !== a + b"
                   type="submit"
                   class="block w-full rounded-md px-3.5 py-2.5 text-center text-sm font-semibold text-white shadow-sm focus-visible:outline-indigo-400"
-                  :class="captchaAnswer === 12 ? 'bg-indigo-400 hover:bg-indigo-500' : 'bg-gray-400 cursor-not-allowed'">
+                  :class="captchaAnswer === a + b ? 'bg-indigo-400 hover:bg-indigo-500' : 'bg-gray-400 cursor-not-allowed'">
                 <span v-if="!sending">Invia</span>
                 <span v-else>Invio…</span>
               </button>
@@ -127,9 +127,9 @@
 </template>
 
 <script setup lang="ts">
-import { ref } from 'vue'
+import { onMounted, ref } from 'vue'
 import { ChevronDownIcon } from '@heroicons/vue/24/solid'
-import { useRuntimeConfig, useNuxtApp } from '#imports'
+import { useRuntimeConfig } from '#imports'
 
 type Props = {
   id?: string
@@ -156,11 +156,19 @@ const captchaAnswer = ref<number | null>(null)
 const sending = ref(false)
 
 const config = useRuntimeConfig()
-const { $emailjs } = useNuxtApp()
+
+// Somma antispam diversa a ogni visita
+const a = ref(6)
+const b = ref(6)
+function newSum () {
+  a.value = 2 + Math.floor(Math.random() * 8)
+  b.value = 2 + Math.floor(Math.random() * 8)
+}
+onMounted(newSum)
 
 async function sendEmail () {
   if (!consent.value) { errorMessage.value = 'Devi accettare i termini e le condizioni.'; return }
-  if (captchaAnswer.value !== 12) { errorMessage.value = 'Captcha errato. Riprova.'; return }
+  if (captchaAnswer.value !== a.value + b.value) { errorMessage.value = 'Captcha errato. Riprova.'; return }
   if (!form.value) { errorMessage.value = 'Modulo non trovato.'; return }
   // honeypot
   const hp = (new FormData(form.value).get('company_hp') || '').toString()
@@ -170,7 +178,9 @@ async function sendEmail () {
     sending.value = true
     errorMessage.value = ''
     confirmation.value = ''
-    await ($emailjs as any).sendForm(
+    // Libreria caricata solo quando serve
+    const { default: emailjs } = await import('@emailjs/browser')
+    await emailjs.sendForm(
         String(config.public.emailjsServiceId),
         String(config.public.emailjsTemplateId),
         form.value,
@@ -183,6 +193,7 @@ async function sendEmail () {
     interestArea.value = 'Ristrutturazioni'
     consent.value = false
     captchaAnswer.value = null
+    newSum()
   } catch (e: any) {
     errorMessage.value = e?.text || 'Si è verificato un errore. Riprova più tardi.'
     // console.error('EmailJS error:', e)

@@ -16,7 +16,7 @@ jobs:
   deploy:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
@@ -26,6 +26,15 @@ jobs:
           cache: npm
 
       - run: npm ci
+
+      # Le foto ridimensionate si rifanno solo se cambiano
+      - uses: actions/cache@v4
+        id: photos
+        with:
+          path: public/img/_opt
+          key: photos-${{ hashFiles('scripts/images.mjs', 'public/img/**', '!public/img/_opt/**') }}
+      - if: steps.photos.outputs.cache-hit == 'true'
+        run: find public/img/_opt -type f -exec touch {} +
 
       - name: Generate static site
         run: npm run generate
@@ -52,7 +61,7 @@ jobs:
       # so a page never points to a file that is not there yet.
       # One connection only: parallel ones hang on this server.
       - name: Upload over FTPS
-        timeout-minutes: 10
+        timeout-minutes: 35
         env:
           FTP_HOST: ${{ secrets.FTP_HOST }}
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}

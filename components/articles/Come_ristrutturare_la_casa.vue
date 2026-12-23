@@ -24,7 +24,7 @@
 
                 <!-- Link alla copertina con Fancybox -->
                 <a
-                    href="/img/pubblicazioni/CRC_marzo_aprile_2024/crc_marzo_2024_copertina.webp"
+                    :href="photoFull('/img/pubblicazioni/CRC_marzo_aprile_2024/crc_marzo_2024_copertina.webp')"
                     data-fancybox="gallery2"
                     data-caption="Come Ristrutturare La Casa — Mar/Apr 2024"
                     class="hover:text-indigo-500 flex items-center gap-2 my-10"
@@ -38,11 +38,12 @@
               <div class="mt-10 space-y-16 border-t border-gray-200 pt-10 sm:mt-16 sm:pt-16">
                 <div class="overflow-hidden mx-auto">
                   <a
-                      href="/img/pubblicazioni/CRC_marzo_aprile_2024/pagina1.webp"
+                      :href="photoFull('/img/pubblicazioni/CRC_marzo_aprile_2024/pagina1.webp')"
                       data-fancybox="gallery2"
                       data-caption="Rinascita in nero — pagina 1"
                   >
-                    <img
+                    <SiteImage
+                        sizes="(min-width: 1024px) 90vw, 100vw"
                         src="/img/pubblicazioni/CRC_marzo_aprile_2024/pagina1.webp"
                         alt="Rinascita in nero — pagina 1"
                         class="w-full max-w-5xl object-cover"
@@ -53,11 +54,12 @@
 
                 <div class="overflow-hidden mx-auto">
                   <a
-                      href="/img/pubblicazioni/CRC_marzo_aprile_2024/pagina2.webp"
+                      :href="photoFull('/img/pubblicazioni/CRC_marzo_aprile_2024/pagina2.webp')"
                       data-fancybox="gallery2"
                       data-caption="Rinascita in nero — pagina 2"
                   >
-                    <img
+                    <SiteImage
+                        sizes="(min-width: 1024px) 90vw, 100vw"
                         src="/img/pubblicazioni/CRC_marzo_aprile_2024/pagina2.webp"
                         alt="Rinascita in nero — pagina 2"
                         class="w-full max-w-5xl object-cover"
@@ -68,11 +70,12 @@
 
                 <div class="overflow-hidden mx-auto">
                   <a
-                      href="/img/pubblicazioni/CRC_marzo_aprile_2024/pagina3.webp"
+                      :href="photoFull('/img/pubblicazioni/CRC_marzo_aprile_2024/pagina3.webp')"
                       data-fancybox="gallery2"
                       data-caption="Rinascita in nero — pagina 3"
                   >
-                    <img
+                    <SiteImage
+                        sizes="(min-width: 1024px) 90vw, 100vw"
                         src="/img/pubblicazioni/CRC_marzo_aprile_2024/pagina3.webp"
                         alt="Rinascita in nero — pagina 3"
                         class="w-full max-w-5xl object-cover"
@@ -83,11 +86,12 @@
 
                 <div class="overflow-hidden mx-auto">
                   <a
-                      href="/img/pubblicazioni/CRC_marzo_aprile_2024/pagina4.webp"
+                      :href="photoFull('/img/pubblicazioni/CRC_marzo_aprile_2024/pagina4.webp')"
                       data-fancybox="gallery2"
                       data-caption="Rinascita in nero — pagina 4"
                   >
-                    <img
+                    <SiteImage
+                        sizes="(min-width: 1024px) 90vw, 100vw"
                         src="/img/pubblicazioni/CRC_marzo_aprile_2024/pagina4.webp"
                         alt="Rinascita in nero — pagina 4"
                         class="w-full max-w-5xl object-cover"
@@ -98,11 +102,12 @@
 
                 <div class="overflow-hidden mx-auto">
                   <a
-                      href="/img/pubblicazioni/CRC_marzo_aprile_2024/pagina5.webp"
+                      :href="photoFull('/img/pubblicazioni/CRC_marzo_aprile_2024/pagina5.webp')"
                       data-fancybox="gallery2"
                       data-caption="Rinascita in nero — pagina 5"
                   >
-                    <img
+                    <SiteImage
+                        sizes="(min-width: 1024px) 90vw, 100vw"
                         src="/img/pubblicazioni/CRC_marzo_aprile_2024/pagina5.webp"
                         alt="Rinascita in nero — pagina 5"
                         class="w-full max-w-5xl object-cover"
@@ -123,16 +128,4 @@
 
 <script setup lang="ts">
 import { DocumentMagnifyingGlassIcon as DocumentSearchIcon } from '@heroicons/vue/24/outline'
-
-const pageTitle = `'PAINT IT BLACK' — Come Ristrutturare La Casa (Mar–Apr 2024)`
-
-useHead({
-  title: pageTitle,
-  meta: [
-    { name: 'description', content: 'Rinascita in nero: bilocale a Viareggio trasformato in open space con palette scura e dettagli in rovere.' },
-    { property: 'og:title', content: pageTitle },
-    { property: 'og:description', content: 'Galleria dell’articolo su CRC — Mar/Apr 2024.' },
-    { property: 'og:image', content: '/img/pubblicazioni/CRC_marzo_aprile_2024/crc_marzo_2024_copertina.webp' }
-  ]
-})
 </script>

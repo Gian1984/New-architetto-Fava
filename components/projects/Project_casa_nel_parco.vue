@@ -13,23 +13,7 @@
         <!-- Galleria -->
         <div class="lg:mt-0 lg:col-start-1 lg:col-span-8 lg:mr-32 lg:row-start-1 lg:row-span-3">
           <div class="grid grid-cols-1 lg:grid-cols-1 lg:gap-8 mt-3">
-            <div v-for="image in product.images" :key="image.id">
-              <a
-                  :href="image.imageSrc"
-                  data-fancybox="gallery-project"
-                  :data-caption="image.imageAlt"
-              >
-                <img
-                    :src="image.imageSrc"
-                    :alt="image.imageAlt"
-                    :class="[
-                    image.primary ? 'lg:col-span-2 lg:row-span-2' : 'hidden lg:block',
-                    'w-full mt-3 hover:opacity-75'
-                  ]"
-                    loading="lazy" decoding="async"
-                />
-              </a>
-            </div>
+            <ProjectPhoto v-for="(image, i) in product.images" :key="image.id" :image="image" :eager="i === 0" />
           </div>
         </div>
 
@@ -63,8 +47,6 @@
 </template>
 
 <script setup lang="ts">
-import { onMounted, onBeforeUnmount } from 'vue'
-const { $fancybox } = useNuxtApp()
 
 type ProjectImage = {
   id: number
@@ -83,11 +65,11 @@ const product: ProjectView = {
     { id: 1, name: 'Vista esterna 1', imageSrc: '/img/vista-esterna-01.jpg', imageAlt: 'Casa nel Parco – vista esterna 1', primary: true },
     { id: 2, name: 'Vista esterna 2', imageSrc: '/img/vista-esterna-02.jpg', imageAlt: 'Casa nel Parco – vista esterna 2', primary: true },
     { id: 3, name: 'Vista interna 1', imageSrc: '/img/vista-interna-01.jpg', imageAlt: 'Casa nel Parco – vista interna 1', primary: true },
-    { id: 4, name: 'Vista interna 2', imageSrc: '/img/vista-interna-04.jpg', imageAlt: 'Casa nel Parco – vista interna 2', primary: true },
+    { id: 4, name: 'Vista interna 2', imageSrc: '/img/vista-interna-04-.jpg', imageAlt: 'Casa nel Parco – vista interna 2', primary: true },
     { id: 5, name: 'Vista interna 3', imageSrc: '/img/vista-interna-02.jpg', imageAlt: 'Casa nel Parco – vista interna 3', primary: true },
     { id: 6, name: 'Esploso', imageSrc: '/img/vista-esploso-04.jpg', imageAlt: 'Casa nel Parco – esploso', primary: true },
     { id: 7, name: 'Planimetria piano terra', imageSrc: '/img/PIANO-TERRA.jpg', imageAlt: 'Casa nel Parco – planimetria piano terra', primary: true },
-    { id: 8, name: 'Planimetria primo piano', imageSrc: '/img/PIANO-PRIMO-CON-VUOTO.jpg', imageAlt: 'Casa nel Parco – planimetria primo piano', primary: true },
+    { id: 8, name: 'Planimetria primo piano', imageSrc: '/img/PIANO-PRIMO-_-CON-VUOTO-PICCOLO.jpg', imageAlt: 'Casa nel Parco – planimetria primo piano', primary: true },
     { id: 9, name: 'Stato di fatto', imageSrc: '/img/stato-di-fatto.jpg', imageAlt: 'Casa nel Parco – stato di fatto', primary: true }
   ],
   description: `
@@ -105,17 +87,4 @@ const product: ProjectView = {
   ]
 }
 
-onMounted(() => {
-  // Se hai il plugin con router.afterEach questo è superfluo, ma qui è “safe”
-  try {
-    $fancybox?.bind('[data-fancybox="gallery-project"]', {
-      groupAll: true,
-      hideScrollbar: false
-    })
-  } catch {}
-})
-
-onBeforeUnmount(() => {
-  try { $fancybox?.destroy() } catch {}
-})
 </script>

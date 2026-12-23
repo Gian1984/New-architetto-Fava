@@ -27,7 +27,7 @@
 
                 <!-- Fancybox opener (copertina) -->
                 <a
-                    href="/img/pubblicazioni/100idee_luglio2022/copertina_idee.webp"
+                    :href="photoFull('/img/pubblicazioni/100idee_luglio2022/copertina_idee.webp')"
                     data-fancybox="gallery-100idee"
                     data-caption="100 Idee per Ristrutturare — Luglio 2022 (Copertina)"
                     class="hover:text-indigo-500 flex items-center gap-2 my-10"
@@ -41,11 +41,12 @@
               <div class="mt-10 space-y-16 border-t border-gray-200 pt-10 sm:mt-16 sm:pt-16">
                 <div class="overflow-hidden object-cover object-center mx-auto">
                   <a
-                      href="/img/pubblicazioni/100idee_luglio2022/100idee_luglio2022_1.webp"
+                      :href="photoFull('/img/pubblicazioni/100idee_luglio2022/100idee_luglio2022_1.webp')"
                       data-fancybox="gallery-100idee"
                       data-caption="Il wellness a casa"
                   >
-                    <img
+                    <SiteImage
+                        sizes="(min-width: 1024px) 90vw, 100vw"
                         src="/img/pubblicazioni/100idee_luglio2022/100idee_luglio2022_1.webp"
                         alt="Il wellness a casa"
                         class="aspect-w-3 aspect-h-2 object-cover sm:pr-2 lg:pr-12 float-end"
@@ -56,11 +57,12 @@
 
                 <div class="overflow-hidden object-cover object-center mx-auto">
                   <a
-                      href="/img/pubblicazioni/100idee_luglio2022/100idee_luglio2022_2.webp"
+                      :href="photoFull('/img/pubblicazioni/100idee_luglio2022/100idee_luglio2022_2.webp')"
                       data-fancybox="gallery-100idee"
                       data-caption="Luogo di rigenerazione"
                   >
-                    <img
+                    <SiteImage
+                        sizes="(min-width: 1024px) 90vw, 100vw"
                         src="/img/pubblicazioni/100idee_luglio2022/100idee_luglio2022_2.webp"
                         alt="Luogo di rigenerazione"
                         class="aspect-w-3 aspect-h-2 object-cover object-center"
@@ -71,11 +73,12 @@
 
                 <div class="overflow-hidden object-cover object-center mx-auto">
                   <a
-                      href="/img/pubblicazioni/100idee_luglio2022/100idee_luglio2022_3.webp"
+                      :href="photoFull('/img/pubblicazioni/100idee_luglio2022/100idee_luglio2022_3.webp')"
                       data-fancybox="gallery-100idee"
                       data-caption="Relax e integrazione"
                   >
-                    <img
+                    <SiteImage
+                        sizes="(min-width: 1024px) 90vw, 100vw"
                         src="/img/pubblicazioni/100idee_luglio2022/100idee_luglio2022_3.webp"
                         alt="Relax e integrazione"
                         class="aspect-w-5 aspect-h-2 object-cover object-center"
@@ -86,11 +89,12 @@
 
                 <div class="overflow-hidden object-cover object-center mx-auto">
                   <a
-                      href="/img/pubblicazioni/100idee_luglio2022/100idee_luglio2022_4.webp"
+                      :href="photoFull('/img/pubblicazioni/100idee_luglio2022/100idee_luglio2022_4.webp')"
                       data-fancybox="gallery-100idee"
                       data-caption="Spa in camera"
                   >
-                    <img
+                    <SiteImage
+                        sizes="(min-width: 1024px) 90vw, 100vw"
                         src="/img/pubblicazioni/100idee_luglio2022/100idee_luglio2022_4.webp"
                         alt="Spa in camera"
                         class="aspect-w-5 aspect-h-2 object-cover object-center"
@@ -111,8 +115,5 @@
 
 <script setup lang="ts">
    import { DocumentMagnifyingGlassIcon } from '@heroicons/vue/24/outline'
-   import '@fancyapps/ui/dist/fancybox/fancybox.css'
-   import { Fancybox } from '@fancyapps/ui'
-   Fancybox.bind('[data-fancybox]', { Thumbs: { autoStart: true } })
 
 </script>

@@ -19,13 +19,7 @@ function scrollTop() {
   window.scrollTo({ top: 0, behavior: 'smooth' })
 }
 
-// --- DATI HARD-CODED ---
 const COMPANY_NAME = 'Arch. Claudio Fava'
-const COMPANY_PIVA = '10620700012'
-const COMPANY_ADDRESS = 'Corso Turati 19/b, Torino'
-const COMPANY_EMAIL = 'info@favaclaudio.com'
-const COMPANY_PHONE = '+39 328 864 8607'
-const MAPS_URL = 'https://www.google.com/maps/search/?api=1&query=Corso+Turati+19%2Fb%2C+Torino'
 const WEBMASTER_NAME = 'WebMaster Gianluca Tiengo'
 const WEBMASTER_URL = 'https://gianlucatiengo.com/'
 
@@ -33,7 +27,7 @@ const social = {
   social: [
     {
       name: 'facebook',
-      href: 'https://www.facebook.com/search/top?q=claudiofava.arch',
+      href: BUSINESS.facebook,
       icon: defineComponent({
         render: () =>
             h('svg', { fill: 'currentColor', viewBox: '0 0 24 24', class: 'h-6 w-6' }, [
@@ -43,7 +37,7 @@ const social = {
     },
     {
       name: 'instagram',
-      href: 'https://www.instagram.com/claudiofava.arch/',
+      href: BUSINESS.instagram,
       icon: defineComponent({
         render: () =>
             h('svg', { fill: 'currentColor', viewBox: '0 0 24 24', class: 'h-6 w-6' }, [
@@ -53,7 +47,7 @@ const social = {
     },
     {
       name: 'pinterest',
-      href: 'https://www.pinterest.it/cfava1949/',
+      href: BUSINESS.pinterest,
       icon: defineComponent({
         render: () =>
             h('svg', { fill: 'currentColor', viewBox: '0 0 24 24', class: 'h-6 w-6' }, [
@@ -78,39 +72,38 @@ const social = {
             class="mx-auto flex flex-col items-center text-center"
             aria-label="Torna in alto"
         >
-          <img
+          <SiteImage
               src="/img/cropped-logo-small.png"
-              alt="Logo"
+              alt=""
+              sizes="48px"
               class="block h-12 w-auto object-contain"
-              loading="eager"
-              decoding="async"
           />
           <p class="mt-4 hidden md:block text-xs">{{ COMPANY_NAME }}</p>
         </button>
 
 
         <!-- address -->
-        <a :href="MAPS_URL" target="_blank" rel="noopener" class="text-white hover:text-gray-300 mx-auto text-center">
+        <a :href="BUSINESS.mapsUrl" :aria-label="`Apri la mappa: ${BUSINESS.address}`" target="_blank" rel="noopener" class="text-white hover:text-gray-300 mx-auto text-center">
           <span class="h-12 w-12 rounded-md flex items-center justify-center border border-white mx-auto">
             <MapPinIcon class="h-6 w-6" />
           </span>
-          <p class="mt-4 hidden md:block text-xs">{{ COMPANY_ADDRESS }}</p>
+          <p class="mt-4 hidden md:block text-xs">{{ BUSINESS.address }}</p>
         </a>
 
         <!-- email -->
-        <a :href="`mailto:${COMPANY_EMAIL}`" class="text-white hover:text-gray-300 mx-auto text-center">
+        <a :href="`mailto:${BUSINESS.email}`" :aria-label="`Scrivi a ${BUSINESS.email}`" class="text-white hover:text-gray-300 mx-auto text-center">
           <span class="h-12 w-12 rounded-md flex items-center justify-center border border-white mx-auto">
             <EnvelopeIcon class="h-6 w-6" />
           </span>
-          <p class="mt-4 hidden md:block text-xs">{{ COMPANY_EMAIL }}</p>
+          <p class="mt-4 hidden md:block text-xs">{{ BUSINESS.email }}</p>
         </a>
 
         <!-- phone -->
-        <a :href="`tel:${COMPANY_PHONE.replace(/\\s+/g, '')}`" class="text-white hover:text-gray-300 mx-auto text-center">
+        <a :href="BUSINESS.phoneHref" :aria-label="`Chiama ${BUSINESS.phone}`" class="text-white hover:text-gray-300 mx-auto text-center">
           <span class="h-12 w-12 rounded-md flex items-center justify-center border border-white mx-auto">
             <PhoneIcon class="h-6 w-6" />
           </span>
-          <p class="mt-4 hidden md:block text-xs">{{ COMPANY_PHONE }}</p>
+          <p class="mt-4 hidden md:block text-xs">{{ BUSINESS.phone }}</p>
         </a>
       </div>
 
@@ -135,7 +128,7 @@ const social = {
 
     <div class="mx-auto max-w-7xl px-4 pb-6">
       <p class="text-center text-xs">
-        © {{ currentYear }} {{ COMPANY_NAME }} – P.IVA {{ COMPANY_PIVA }}.
+        © {{ currentYear }} {{ COMPANY_NAME }} – P.IVA {{ BUSINESS.vat }}.
         Tutti i diritti riservati.
         <NuxtLink :to="WEBMASTER_URL" class="underline hover:text-gray-300">{{ WEBMASTER_NAME }}</NuxtLink>.
       </p>

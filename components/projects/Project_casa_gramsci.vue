@@ -10,24 +10,7 @@
         <!-- Galleria -->
         <div class="lg:mt-0 lg:col-start-1 lg:col-span-8 lg:mr-32 lg:row-start-1 lg:row-span-3">
           <div class="grid grid-cols-1 lg:grid-cols-1 lg:gap-8 mt-3">
-            <div v-for="image in product.images" :key="image.id">
-              <a
-                  :href="image.imageSrc"
-                  data-fancybox="gallery-project"
-                  :data-caption="image.imageAlt"
-              >
-                <img
-                    :src="image.imageSrc"
-                    :alt="image.imageAlt"
-                    :class="[
-                    image.primary ? 'lg:col-span-2 lg:row-span-2' : 'hidden lg:block',
-                    'w-full mt-3 hover:opacity-75'
-                  ]"
-                    width="1200" height="800"
-                    loading="lazy" decoding="async"
-                />
-              </a>
-            </div>
+            <ProjectPhoto v-for="(image, i) in product.images" :key="image.id" :image="image" :eager="i === 0" />
           </div>
         </div>
 
@@ -84,8 +67,6 @@
 </template>
 
 <script setup lang="ts">
-import { onBeforeUnmount } from 'vue'
-const { $fancybox } = useNuxtApp()
 
 type ProjectImage = {
   id: number
@@ -160,8 +141,4 @@ const product: ProjectView = {
   ]
 }
 
-// pulizia Fancybox quando si lascia la pagina
-onBeforeUnmount(() => {
-  try { $fancybox?.destroy() } catch {}
-})
 </script>

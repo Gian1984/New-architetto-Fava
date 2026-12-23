@@ -1,6 +1,10 @@
 <script setup lang="ts">
+import { imageAlts } from '~/utils/imageAlts'
+import { coverSizes } from '~/utils/photo'
+
 defineProps<{
   img: string
+  alt?: string
   title: string
   text?: string
   pretitle?: string
@@ -15,7 +19,7 @@ defineProps<{
       <div class="relative shadow-xl sm:overflow-hidden min-h-screen">
         <!-- background image -->
         <div class="absolute inset-0">
-          <img class="h-full w-full object-cover" :src="img" :alt="title" loading="lazy" />
+          <SiteImage class="h-full w-full object-cover" :src="img" :alt="imageAlts[img] ?? alt ?? title" :sizes="coverSizes(img)" />
         </div>
 
         <!-- overlay bottom-right -->
@@ -26,7 +30,7 @@ defineProps<{
                    max-w-sm md:max-w-xs lg:max-w-xs xl:max-w-xs"
           >
             <div class="bg-white/50 lg:ml-12 p-2">
-              <h2 v-if="pretitle" class="mt-2 text-sm lg:text-base text-black">{{ pretitle }}</h2>
+              <p v-if="pretitle" class="mt-2 text-sm lg:text-base text-black">{{ pretitle }}</p>
               <h2 class="pt-1 text-base md:text-lg lg:text-xl text-gray-700 text-left">
                 {{ title }}
               </h2>

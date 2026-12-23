@@ -6,11 +6,20 @@ export default defineNuxtConfig({
         head: {
             htmlAttrs: {
                 lang: 'it'
-            }
+            },
+            link: [
+                { rel: 'icon', href: '/favicon.ico' },
+                { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' }
+            ]
         }
     },
 
-    css: ['@fancyapps/ui/dist/fancybox/fancybox.css'],
+    // Link interni con la barra finale: evita un redirect a ogni pagina
+    experimental: {
+        defaults: {
+            nuxtLink: { trailingSlash: 'append' }
+        }
+    },
 
     postcss: {
         plugins: {
@@ -36,7 +45,8 @@ export default defineNuxtConfig({
     ],
 
     site: {
-        url: 'https://www.favaclaudio.com/'
+        url: 'https://www.favaclaudio.com/',
+        trailingSlash: true
     },
 
     sitemap: {

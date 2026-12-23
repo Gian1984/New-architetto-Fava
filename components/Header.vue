@@ -15,7 +15,7 @@ const navigation = {
   social: [
     {
       name: 'facebook',
-      href: 'https://www.facebook.com/search/top?q=claudiofava.arch',
+      href: BUSINESS.facebook,
       icon: defineComponent({
         render: () =>
             h('svg', { fill: 'currentColor', viewBox: '0 0 24 24', class: 'h-6 w-6', 'aria-hidden': 'true' }, [
@@ -25,7 +25,7 @@ const navigation = {
     },
     {
       name: 'instagram',
-      href: 'https://www.instagram.com/claudiofava.arch/',
+      href: BUSINESS.instagram,
       icon: defineComponent({
         render: () =>
             h('svg', { fill: 'currentColor', viewBox: '0 0 24 24', class: 'h-6 w-6', 'aria-hidden': 'true' }, [
@@ -35,7 +35,7 @@ const navigation = {
     },
     {
       name: 'pinterest',
-      href: 'https://www.pinterest.it/cfava1949/',
+      href: BUSINESS.pinterest,
       icon: defineComponent({
         render: () =>
             h('svg', { fill: 'currentColor', viewBox: '0 0 24 24', class: 'h-6 w-6', 'aria-hidden': 'true' }, [
@@ -74,14 +74,12 @@ function goHomeTop() {
           <!-- logo -->
           <div class="flex items-center lg:pr-44">
             <button type="button" @click="goHomeTop" class="flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-black focus-visible:ring-offset-2 rounded" aria-label="vai alla homepage">
-              <img
+              <SiteImage
                   src="/img/logo_black.png"
+                  sizes="181px"
                   alt="logo claudio fava arch"
                   class="h-8 w-auto lg:h-12 object-contain"
-                  loading="eager"
-                  decoding="async"
-                  width="120"
-                  height="48"
+                  eager
               />
             </button>
           </div>

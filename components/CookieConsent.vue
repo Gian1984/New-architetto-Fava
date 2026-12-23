@@ -5,7 +5,6 @@
       class="fixed inset-x-0 bottom-0 z-50 border-t border-gray-800 bg-gray-900/95 text-white backdrop-blur"
       role="dialog"
       aria-labelledby="cookie-title"
-      aria-modal="true"
   >
     <div class="mx-auto max-w-7xl p-4 md:p-5">
       <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
@@ -96,7 +95,7 @@ const STORAGE_KEY = 'cookieConsent.v1'
 
 const mounted = ref(false)
 const decision = ref<null | 'accepted' | 'rejected' | 'custom'>(null)
-const prefs = reactive<ConsentPrefs>({ analytics: true, ads: false })
+const prefs = reactive<ConsentPrefs>({ analytics: false, ads: false })
 
 onMounted(() => {
   mounted.value = true
@@ -147,52 +146,38 @@ function resetConsent() {
   localStorage.removeItem(STORAGE_KEY)
 }
 
-/**
- * Applica le preferenze.
- * In assenza di Tag Manager/gtag, qui ci limitiamo
- * a predisporre gli hook commentati per uso futuro.
- */
+/** Comunica la scelta a Google Analytics, che si carica solo dopo il consenso alle statistiche */
+const GA_ID = 'G-9TDCZ9V398'
+let started = false
+
 function applyConsent(p: ConsentPrefs) {
-  if (typeof window === 'undefined') return
-
-  // Esempio (commentato) per quando aggiungerai gtag/GTManager:
-  /*
-  const gtag = (window as any).gtag || ((...args: any[]) => {
-    window.dataLayer = window.dataLayer || []
-    window.dataLayer.push(args)
-  })
-
-  gtag('consent', 'update', {
+  const w = window as any
+  const choice = {
     analytics_storage: p.analytics ? 'granted' : 'denied',
     ad_storage: p.ads ? 'granted' : 'denied',
     ad_user_data: p.ads ? 'granted' : 'denied',
     ad_personalization: p.ads ? 'granted' : 'denied'
-  })
-
-  if (p.analytics) {
-    const payload = {
-      page_path: location.pathname + location.search + location.hash,
-      page_location: location.href,
-      page_title: document.title
-    }
-    window.dataLayer?.push({ event: 'page_view', ...payload })
-    gtag('event', 'page_view', payload)
   }
-  */
-}
 
-/* Hook per dataLayer (commentato finché non avrai un TM)
-function pushChoiceEvent(action: 'accept_all' | 'reject_all' | 'custom') {
-  if (typeof window === 'undefined') return
-  window.dataLayer = window.dataLayer || []
-  window.dataLayer.push({
-    event: 'consent_choice',
-    consent_action: action,
-    consent_analytics: prefs.analytics,
-    consent_ads: prefs.ads
-  })
+  if (started) {
+    w.gtag('consent', 'update', choice)
+    return
+  }
+  if (!p.analytics) return
+
+  started = true
+  w.dataLayer = w.dataLayer || []
+  // gtag richiede proprio l'oggetto `arguments`
+  w.gtag = function () { w.dataLayer.push(arguments) }
+  w.gtag('consent', 'default', choice)
+  w.gtag('js', new Date())
+  w.gtag('config', GA_ID)
+
+  const s = document.createElement('script')
+  s.async = true
+  s.src = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`
+  document.head.appendChild(s)
 }
-*/
 </script>
 
 

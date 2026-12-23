@@ -1,9 +1,9 @@
 <template>
   <section class="mx-auto max-w-full px-4 py-10 sm:px-6 lg:px-12">
     <div class="mb-8 text-center">
-      <h2 class="text-xl font-semibold tracking-tight text-gray-900 border-b border-black inline-block pb-2">
+      <h1 class="text-xl font-semibold tracking-tight text-gray-900 border-b border-black inline-block pb-2">
         PROGETTI
-      </h2>
+      </h1>
       <p class="mt-3 text-gray-600 max-w-2xl mx-auto">
         Selezione di lavori tra residenziale, retail e concept.
       </p>
@@ -15,17 +15,17 @@
           <div class="w-full overflow-hidden rounded-sm">
             <!-- Contenitore 16:9 -->
             <div class="relative w-full" style="padding-bottom:56.25%">
-              <img
+              <SiteImage
                   :src="p.cover"
-                  :alt="p.title"
+                  :alt="imageAlts[p.cover] ?? p.title"
+                  sizes="(min-width: 1024px) 31vw, (min-width: 640px) 48vw, 100vw"
                   class="absolute inset-0 h-full w-full object-cover object-center transition-opacity duration-300 group-hover:opacity-90"
-                  loading="lazy"
               />
             </div>
           </div>
-          <h3 class="mt-3 uppercase text-sm sm:text-base lg:text-lg font-medium text-black group-hover:text-gray-600">
+          <h2 class="mt-3 uppercase text-sm sm:text-base lg:text-lg font-medium text-black group-hover:text-gray-600">
             {{ p.title }}
-          </h3>
+          </h2>
         </NuxtLink>
       </article>
     </div>
@@ -38,13 +38,14 @@
 
 <script setup lang="ts">
 import { publicProjects } from '~/utils/projectRegistry'
-import { useSeoMeta } from '#imports'
+import { imageAlts } from '~/utils/imageAlts'
 
-useSeoMeta({
-  title: 'Progetti — Claudio Fava Architetto',
-  description: 'Portfolio di progetti: interior, ristrutturazioni, retail e concept.',
-  ogTitle: 'Progetti — Claudio Fava Architetto',
-  ogDescription: 'Portfolio di progetti: interior, ristrutturazioni, retail e concept.',
+usePageSeo({
+  title: 'Progetti di ristrutturazione e interior design a Torino | Claudio Fava Architetto',
+  description: 'Case, uffici, locali e concorsi: i progetti di Claudio Fava Architetto a Torino e provincia, tra ristrutturazioni, interni e arredi su misura.',
+  path: '/projects',
+  image: '/img/casagramsci/01.webp',
+  breadcrumb: [['Progetti', '/projects']]
 })
 
 const list = publicProjects()

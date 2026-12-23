@@ -1,0 +1,1734 @@
+{
+ "/img/2013-07-16-B-N-low.jpg": {
+  "base": "2013-07-16-B-N-low-jpg",
+  "width": 2553,
+  "height": 2617,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2553
+  ]
+ },
+ "/img/2017-01-09_Progetto-Centrale-operativa-Tav-A1.jpg": {
+  "base": "2017-01-09_Progetto-Centrale-operativa-Tav-A1-jpg",
+  "width": 4920,
+  "height": 2193,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/20170415_173308-BN-1.jpg": {
+  "base": "20170415_173308-BN-1-jpg",
+  "width": 5312,
+  "height": 2988,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/20170415_173308-BN-copy.jpg": {
+  "base": "20170415_173308-BN-copy-jpg",
+  "width": 5312,
+  "height": 2988,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/casagramsci/01.webp": {
+  "base": "casagramsci/01-webp",
+  "width": 6720,
+  "height": 4480,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/casagramsci/02.webp": {
+  "base": "casagramsci/02-webp",
+  "width": 6720,
+  "height": 4480,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/casagramsci/09.webp": {
+  "base": "casagramsci/09-webp",
+  "width": 6720,
+  "height": 4480,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/casagramsci/10.webp": {
+  "base": "casagramsci/10-webp",
+  "width": 2400,
+  "height": 3600,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2400
+  ]
+ },
+ "/img/casagramsci/11.webp": {
+  "base": "casagramsci/11-webp",
+  "width": 6720,
+  "height": 4480,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/casagramsci/12.webp": {
+  "base": "casagramsci/12-webp",
+  "width": 6720,
+  "height": 4480,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/casagramsci/13.webp": {
+  "base": "casagramsci/13-webp",
+  "width": 6720,
+  "height": 4480,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/casagramsci/14.webp": {
+  "base": "casagramsci/14-webp",
+  "width": 4480,
+  "height": 6720,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/casagramsci/15.webp": {
+  "base": "casagramsci/15-webp",
+  "width": 4480,
+  "height": 4664,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/casagramsci/16.webp": {
+  "base": "casagramsci/16-webp",
+  "width": 4480,
+  "height": 4664,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/casagramsci/17.webp": {
+  "base": "casagramsci/17-webp",
+  "width": 4480,
+  "height": 6720,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/casagramsci/18.webp": {
+  "base": "casagramsci/18-webp",
+  "width": 4480,
+  "height": 6720,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/casagramsci/19.webp": {
+  "base": "casagramsci/19-webp",
+  "width": 2400,
+  "height": 3600,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2400
+  ]
+ },
+ "/img/casagramsci/20.webp": {
+  "base": "casagramsci/20-webp",
+  "width": 4479,
+  "height": 6718,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/casagramsci/21.webp": {
+  "base": "casagramsci/21-webp",
+  "width": 4480,
+  "height": 6720,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/casagramsci/22.webp": {
+  "base": "casagramsci/22-webp",
+  "width": 4480,
+  "height": 6720,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/casagramsci/23.webp": {
+  "base": "casagramsci/23-webp",
+  "width": 4480,
+  "height": 6720,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/casagramsci/24.webp": {
+  "base": "casagramsci/24-webp",
+  "width": 4480,
+  "height": 6720,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/casagramsci/25.webp": {
+  "base": "casagramsci/25-webp",
+  "width": 4480,
+  "height": 6720,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/casagramsci/26.webp": {
+  "base": "casagramsci/26-webp",
+  "width": 4480,
+  "height": 6720,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/cropped-logo-small.png": {
+  "base": "cropped-logo-small-png",
+  "width": 512,
+  "height": 512,
+  "widths": [
+   512
+  ]
+ },
+ "/img/dante/PIANTA.webp": {
+  "base": "dante/PIANTA-webp",
+  "width": 1654,
+  "height": 945,
+  "widths": [
+   640,
+   1280,
+   1654
+  ]
+ },
+ "/img/dante/PR_R0550 copy-min.webp": {
+  "base": "dante/PR_R0550_copy-min-webp",
+  "width": 2000,
+  "height": 1333,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2000
+  ]
+ },
+ "/img/dante/PR_R0609-HDR-min.webp": {
+  "base": "dante/PR_R0609-HDR-min-webp",
+  "width": 2000,
+  "height": 1333,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2000
+  ]
+ },
+ "/img/dante/PR_R0646-min.webp": {
+  "base": "dante/PR_R0646-min-webp",
+  "width": 1333,
+  "height": 2000,
+  "widths": [
+   640,
+   1280,
+   1333
+  ]
+ },
+ "/img/dante/PR_R0656-min.webp": {
+  "base": "dante/PR_R0656-min-webp",
+  "width": 1333,
+  "height": 2000,
+  "widths": [
+   640,
+   1280,
+   1333
+  ]
+ },
+ "/img/dante/PR_R0667-min.webp": {
+  "base": "dante/PR_R0667-min-webp",
+  "width": 2000,
+  "height": 1333,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2000
+  ]
+ },
+ "/img/dante/PR_R0683-min.webp": {
+  "base": "dante/PR_R0683-min-webp",
+  "width": 1333,
+  "height": 2000,
+  "widths": [
+   640,
+   1280,
+   1333
+  ]
+ },
+ "/img/dante/PR_R0701-min.webp": {
+  "base": "dante/PR_R0701-min-webp",
+  "width": 2000,
+  "height": 1333,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2000
+  ]
+ },
+ "/img/dante/prospettiva.webp": {
+  "base": "dante/prospettiva-webp",
+  "width": 2717,
+  "height": 2244,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   2717
+  ]
+ },
+ "/img/foto-LORA.webp": {
+  "base": "foto-LORA-webp",
+  "width": 3600,
+  "height": 2372,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3600
+  ]
+ },
+ "/img/giocut.jpg": {
+  "base": "giocut-jpg",
+  "width": 732,
+  "height": 732,
+  "widths": [
+   640,
+   732
+  ]
+ },
+ "/img/logo_black.png": {
+  "base": "logo_black-png",
+  "width": 3428,
+  "height": 909,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3428
+  ]
+ },
+ "/img/loragiusta/foto-1-scaled.jpg": {
+  "base": "loragiusta/foto-1-scaled-jpg",
+  "width": 2560,
+  "height": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/loragiusta/foto-2-scaled.jpg": {
+  "base": "loragiusta/foto-2-scaled-jpg",
+  "width": 2560,
+  "height": 1687,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/loragiusta/foto-3-scaled.jpg": {
+  "base": "loragiusta/foto-3-scaled-jpg",
+  "width": 2560,
+  "height": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/loragiusta/foto-4-scaled.jpg": {
+  "base": "loragiusta/foto-4-scaled-jpg",
+  "width": 2560,
+  "height": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/loragiusta/foto-5-scaled.jpg": {
+  "base": "loragiusta/foto-5-scaled-jpg",
+  "width": 2560,
+  "height": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/loragiusta/foto-6-scaled.jpg": {
+  "base": "loragiusta/foto-6-scaled-jpg",
+  "width": 2560,
+  "height": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/loragiusta/foto-7-scaled.jpg": {
+  "base": "loragiusta/foto-7-scaled-jpg",
+  "width": 2560,
+  "height": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/loragiusta/foto-8-scaled.jpg": {
+  "base": "loragiusta/foto-8-scaled-jpg",
+  "width": 2012,
+  "height": 2560,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2012
+  ]
+ },
+ "/img/loragiusta/foto-9-scaled.jpg": {
+  "base": "loragiusta/foto-9-scaled-jpg",
+  "width": 2560,
+  "height": 1707,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/PaintIt/230309_Casa Morelli_prog-ASSONOMETRIA.webp": {
+  "base": "PaintIt/230309_Casa_Morelli_prog-ASSONOMETRIA-webp",
+  "width": 3661,
+  "height": 3071,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3661
+  ]
+ },
+ "/img/PaintIt/230309_Casa Morelli_prog-PIANTA RILIEVO.webp": {
+  "base": "PaintIt/230309_Casa_Morelli_prog-PIANTA_RILIEVO-webp",
+  "width": 3543,
+  "height": 2362,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3543
+  ]
+ },
+ "/img/PaintIt/230309_Casa Morelli_prog-PIANTA SOVRAPPOSIZIONI.webp": {
+  "base": "PaintIt/230309_Casa_Morelli_prog-PIANTA_SOVRAPPOSIZIONI-webp",
+  "width": 3543,
+  "height": 2362,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3543
+  ]
+ },
+ "/img/PaintIt/230309_Casa Morelli_prog-PIANTA.webp": {
+  "base": "PaintIt/230309_Casa_Morelli_prog-PIANTA-webp",
+  "width": 3543,
+  "height": 2362,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3543
+  ]
+ },
+ "/img/PaintIt/SantAmbrogio_01b.webp": {
+  "base": "PaintIt/SantAmbrogio_01b-webp",
+  "width": 3000,
+  "height": 1996,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3000
+  ]
+ },
+ "/img/PaintIt/SantAmbrogio_07.webp": {
+  "base": "PaintIt/SantAmbrogio_07-webp",
+  "width": 3000,
+  "height": 1996,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3000
+  ]
+ },
+ "/img/PaintIt/SantAmbrogio_08.webp": {
+  "base": "PaintIt/SantAmbrogio_08-webp",
+  "width": 1996,
+  "height": 3000,
+  "widths": [
+   640,
+   1280,
+   1920,
+   1996
+  ]
+ },
+ "/img/PaintIt/SantAmbrogio_09.webp": {
+  "base": "PaintIt/SantAmbrogio_09-webp",
+  "width": 1996,
+  "height": 3000,
+  "widths": [
+   640,
+   1280,
+   1920,
+   1996
+  ]
+ },
+ "/img/PaintIt/SantAmbrogio_11.webp": {
+  "base": "PaintIt/SantAmbrogio_11-webp",
+  "width": 3000,
+  "height": 1996,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3000
+  ]
+ },
+ "/img/PaintIt/SantAmbrogio_15.webp": {
+  "base": "PaintIt/SantAmbrogio_15-webp",
+  "width": 3000,
+  "height": 1996,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3000
+  ]
+ },
+ "/img/PaintIt/SantAmbrogio_17.webp": {
+  "base": "PaintIt/SantAmbrogio_17-webp",
+  "width": 3000,
+  "height": 1996,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3000
+  ]
+ },
+ "/img/PaintIt/SantAmbrogio_20.webp": {
+  "base": "PaintIt/SantAmbrogio_20-webp",
+  "width": 1996,
+  "height": 3000,
+  "widths": [
+   640,
+   1280,
+   1920,
+   1996
+  ]
+ },
+ "/img/PaintIt/SantAmbrogio_21bis.webp": {
+  "base": "PaintIt/SantAmbrogio_21bis-webp",
+  "width": 3000,
+  "height": 1996,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3000
+  ]
+ },
+ "/img/PaintIt/SantAmbrogio_21vert.webp": {
+  "base": "PaintIt/SantAmbrogio_21vert-webp",
+  "width": 3000,
+  "height": 3000,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3000
+  ]
+ },
+ "/img/PaintIt/SantAmbrogio_22.webp": {
+  "base": "PaintIt/SantAmbrogio_22-webp",
+  "width": 1996,
+  "height": 3000,
+  "widths": [
+   640,
+   1280,
+   1920,
+   1996
+  ]
+ },
+ "/img/PaintIt/SantAmbrogio_23.webp": {
+  "base": "PaintIt/SantAmbrogio_23-webp",
+  "width": 3000,
+  "height": 2928,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3000
+  ]
+ },
+ "/img/PaintIt/SantAmbrogio_24.webp": {
+  "base": "PaintIt/SantAmbrogio_24-webp",
+  "width": 1996,
+  "height": 3000,
+  "widths": [
+   640,
+   1280,
+   1920,
+   1996
+  ]
+ },
+ "/img/PaintIt/SantAmbrogio_25.webp": {
+  "base": "PaintIt/SantAmbrogio_25-webp",
+  "width": 1996,
+  "height": 3000,
+  "widths": [
+   640,
+   1280,
+   1920,
+   1996
+  ]
+ },
+ "/img/PaintIt/SantAmbrogio_27.webp": {
+  "base": "PaintIt/SantAmbrogio_27-webp",
+  "width": 3000,
+  "height": 1996,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3000
+  ]
+ },
+ "/img/PaintIt/SantAmbrogio_30.webp": {
+  "base": "PaintIt/SantAmbrogio_30-webp",
+  "width": 1996,
+  "height": 3000,
+  "widths": [
+   640,
+   1280,
+   1920,
+   1996
+  ]
+ },
+ "/img/PaintIt/SantAmbrogio_32.webp": {
+  "base": "PaintIt/SantAmbrogio_32-webp",
+  "width": 3000,
+  "height": 1996,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3000
+  ]
+ },
+ "/img/PaintIt/SantAmbrogio_36.webp": {
+  "base": "PaintIt/SantAmbrogio_36-webp",
+  "width": 1996,
+  "height": 3000,
+  "widths": [
+   640,
+   1280,
+   1920,
+   1996
+  ]
+ },
+ "/img/PaintIt/SantAmbrogio_38.webp": {
+  "base": "PaintIt/SantAmbrogio_38-webp",
+  "width": 3000,
+  "height": 1996,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3000
+  ]
+ },
+ "/img/PaintIt/SantAmbrogio_39.webp": {
+  "base": "PaintIt/SantAmbrogio_39-webp",
+  "width": 1996,
+  "height": 3000,
+  "widths": [
+   640,
+   1280,
+   1920,
+   1996
+  ]
+ },
+ "/img/PaintIt/SantAmbrogio_42_bis_.webp": {
+  "base": "PaintIt/SantAmbrogio_42_bis_-webp",
+  "width": 1996,
+  "height": 3000,
+  "widths": [
+   640,
+   1280,
+   1920,
+   1996
+  ]
+ },
+ "/img/PIANO-PRIMO-_-CON-VUOTO-PICCOLO.jpg": {
+  "base": "PIANO-PRIMO-_-CON-VUOTO-PICCOLO-jpg",
+  "width": 3515,
+  "height": 2615,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3515
+  ]
+ },
+ "/img/PIANO-TERRA.jpg": {
+  "base": "PIANO-TERRA-jpg",
+  "width": 3555,
+  "height": 2951,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3555
+  ]
+ },
+ "/img/pianta-piano-terreno.jpg": {
+  "base": "pianta-piano-terreno-jpg",
+  "width": 4552,
+  "height": 3504,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/PRO_7700.jpg": {
+  "base": "PRO_7700-jpg",
+  "width": 1750,
+  "height": 1166,
+  "widths": [
+   640,
+   1280,
+   1750
+  ]
+ },
+ "/img/PRO_7700.webp": {
+  "base": "PRO_7700-webp",
+  "width": 2500,
+  "height": 1666,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2500
+  ]
+ },
+ "/img/PRO_7701.jpg": {
+  "base": "PRO_7701-jpg",
+  "width": 2880,
+  "height": 1920,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   2880
+  ]
+ },
+ "/img/PRO_7711.jpg": {
+  "base": "PRO_7711-jpg",
+  "width": 2880,
+  "height": 1920,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   2880
+  ]
+ },
+ "/img/PRO_7721.jpg": {
+  "base": "PRO_7721-jpg",
+  "width": 1166,
+  "height": 1750,
+  "widths": [
+   640,
+   1166
+  ]
+ },
+ "/img/PRO_7722.jpg": {
+  "base": "PRO_7722-jpg",
+  "width": 1166,
+  "height": 1750,
+  "widths": [
+   640,
+   1166
+  ]
+ },
+ "/img/PRO_7728.jpg": {
+  "base": "PRO_7728-jpg",
+  "width": 1750,
+  "height": 1169,
+  "widths": [
+   640,
+   1280,
+   1750
+  ]
+ },
+ "/img/PRO_7764.jpg": {
+  "base": "PRO_7764-jpg",
+  "width": 2835,
+  "height": 1890,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   2835
+  ]
+ },
+ "/img/PRO_7774.jpg": {
+  "base": "PRO_7774-jpg",
+  "width": 5632,
+  "height": 3755,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/PRO_7805.jpg": {
+  "base": "PRO_7805-jpg",
+  "width": 3500,
+  "height": 2333,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3500
+  ]
+ },
+ "/img/PRO_7840.jpg": {
+  "base": "PRO_7840-jpg",
+  "width": 3500,
+  "height": 2333,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3500
+  ]
+ },
+ "/img/PRO_7860-.jpg": {
+  "base": "PRO_7860--jpg",
+  "width": 2880,
+  "height": 1920,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   2880
+  ]
+ },
+ "/img/PRO_7906.jpg": {
+  "base": "PRO_7906-jpg",
+  "width": 1750,
+  "height": 1166,
+  "widths": [
+   640,
+   1280,
+   1750
+  ]
+ },
+ "/img/PRO_7912.jpg": {
+  "base": "PRO_7912-jpg",
+  "width": 1750,
+  "height": 1166,
+  "widths": [
+   640,
+   1280,
+   1750
+  ]
+ },
+ "/img/PRO_7933.jpg": {
+  "base": "PRO_7933-jpg",
+  "width": 3500,
+  "height": 2333,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3500
+  ]
+ },
+ "/img/PRO_7942.jpg": {
+  "base": "PRO_7942-jpg",
+  "width": 1750,
+  "height": 1166,
+  "widths": [
+   640,
+   1280,
+   1750
+  ]
+ },
+ "/img/PRO_7942.webp": {
+  "base": "PRO_7942-webp",
+  "width": 2500,
+  "height": 1666,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2500
+  ]
+ },
+ "/img/PRO_7943.jpg": {
+  "base": "PRO_7943-jpg",
+  "width": 1750,
+  "height": 1166,
+  "widths": [
+   640,
+   1280,
+   1750
+  ]
+ },
+ "/img/PRO_7948.jpg": {
+  "base": "PRO_7948-jpg",
+  "width": 3500,
+  "height": 2333,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3500
+  ]
+ },
+ "/img/pubblicazioni/100idee_luglio2022/100idee_luglio2022_1.webp": {
+  "base": "pubblicazioni/100idee_luglio2022/100idee_luglio2022_1-webp",
+  "width": 1575,
+  "height": 2048,
+  "widths": [
+   640,
+   1280,
+   1575
+  ]
+ },
+ "/img/pubblicazioni/100idee_luglio2022/100idee_luglio2022_2.webp": {
+  "base": "pubblicazioni/100idee_luglio2022/100idee_luglio2022_2-webp",
+  "width": 1575,
+  "height": 2048,
+  "widths": [
+   640,
+   1280,
+   1575
+  ]
+ },
+ "/img/pubblicazioni/100idee_luglio2022/100idee_luglio2022_3.webp": {
+  "base": "pubblicazioni/100idee_luglio2022/100idee_luglio2022_3-webp",
+  "width": 1575,
+  "height": 2048,
+  "widths": [
+   640,
+   1280,
+   1575
+  ]
+ },
+ "/img/pubblicazioni/100idee_luglio2022/100idee_luglio2022_4.webp": {
+  "base": "pubblicazioni/100idee_luglio2022/100idee_luglio2022_4-webp",
+  "width": 1575,
+  "height": 2048,
+  "widths": [
+   640,
+   1280,
+   1575
+  ]
+ },
+ "/img/pubblicazioni/100idee_luglio2022/copertina_idee.webp": {
+  "base": "pubblicazioni/100idee_luglio2022/copertina_idee-webp",
+  "width": 804,
+  "height": 1008,
+  "widths": [
+   640,
+   804
+  ]
+ },
+ "/img/pubblicazioni/cosedicasa_luglio2022/copertina_cose.webp": {
+  "base": "pubblicazioni/cosedicasa_luglio2022/copertina_cose-webp",
+  "width": 798,
+  "height": 1008,
+  "widths": [
+   640,
+   798
+  ]
+ },
+ "/img/pubblicazioni/cosedicasa_luglio2022/cosedicasa_luglio2022_1.webp": {
+  "base": "pubblicazioni/cosedicasa_luglio2022/cosedicasa_luglio2022_1-webp",
+  "width": 2504,
+  "height": 1577,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2504
+  ]
+ },
+ "/img/pubblicazioni/cosedicasa_luglio2022/cosedicasa_luglio2022_2.webp": {
+  "base": "pubblicazioni/cosedicasa_luglio2022/cosedicasa_luglio2022_2-webp",
+  "width": 2504,
+  "height": 1577,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2504
+  ]
+ },
+ "/img/pubblicazioni/cosedicasa_luglio2022/cosedicasa_luglio2022_3.webp": {
+  "base": "pubblicazioni/cosedicasa_luglio2022/cosedicasa_luglio2022_3-webp",
+  "width": 2504,
+  "height": 1577,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2504
+  ]
+ },
+ "/img/pubblicazioni/cosedicasa_luglio2022/cosedicasa_luglio2022_4.webp": {
+  "base": "pubblicazioni/cosedicasa_luglio2022/cosedicasa_luglio2022_4-webp",
+  "width": 2504,
+  "height": 1577,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2504
+  ]
+ },
+ "/img/pubblicazioni/CRC_marzo_aprile_2024/crc_marzo_2024_copertina.webp": {
+  "base": "pubblicazioni/CRC_marzo_aprile_2024/crc_marzo_2024_copertina-webp",
+  "width": 781,
+  "height": 985,
+  "widths": [
+   640,
+   781
+  ]
+ },
+ "/img/pubblicazioni/CRC_marzo_aprile_2024/pagina1.webp": {
+  "base": "pubblicazioni/CRC_marzo_aprile_2024/pagina1-webp",
+  "width": 1467,
+  "height": 922,
+  "widths": [
+   640,
+   1280,
+   1467
+  ]
+ },
+ "/img/pubblicazioni/CRC_marzo_aprile_2024/pagina2.webp": {
+  "base": "pubblicazioni/CRC_marzo_aprile_2024/pagina2-webp",
+  "width": 1557,
+  "height": 988,
+  "widths": [
+   640,
+   1280,
+   1557
+  ]
+ },
+ "/img/pubblicazioni/CRC_marzo_aprile_2024/pagina3.webp": {
+  "base": "pubblicazioni/CRC_marzo_aprile_2024/pagina3-webp",
+  "width": 1558,
+  "height": 1047,
+  "widths": [
+   640,
+   1280,
+   1558
+  ]
+ },
+ "/img/pubblicazioni/CRC_marzo_aprile_2024/pagina4.webp": {
+  "base": "pubblicazioni/CRC_marzo_aprile_2024/pagina4-webp",
+  "width": 1550,
+  "height": 1084,
+  "widths": [
+   640,
+   1280,
+   1550
+  ]
+ },
+ "/img/pubblicazioni/CRC_marzo_aprile_2024/pagina5.webp": {
+  "base": "pubblicazioni/CRC_marzo_aprile_2024/pagina5-webp",
+  "width": 1550,
+  "height": 1084,
+  "widths": [
+   640,
+   1280,
+   1550
+  ]
+ },
+ "/img/rasoparete/pianta-piano-PRIMO-scaled.jpg": {
+  "base": "rasoparete/pianta-piano-PRIMO-scaled-jpg",
+  "width": 2416,
+  "height": 2560,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2416
+  ]
+ },
+ "/img/rasoparete/pianta-piano-TERRENO-scaled.jpg": {
+  "base": "rasoparete/pianta-piano-TERRENO-scaled-jpg",
+  "width": 2396,
+  "height": 2560,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2396
+  ]
+ },
+ "/img/rasoparete/SPACCATO-scaled.jpg": {
+  "base": "rasoparete/SPACCATO-scaled-jpg",
+  "width": 2248,
+  "height": 2560,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2248
+  ]
+ },
+ "/img/rasoparete/vista-01-1-scaled.jpg": {
+  "base": "rasoparete/vista-01-1-scaled-jpg",
+  "width": 2560,
+  "height": 1280,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/rasoparete/vista-02-1-scaled.jpg": {
+  "base": "rasoparete/vista-02-1-scaled-jpg",
+  "width": 2560,
+  "height": 1280,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/rasoparete/vista-03-1-scaled.jpg": {
+  "base": "rasoparete/vista-03-1-scaled-jpg",
+  "width": 2560,
+  "height": 1280,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/rasoparete/vista-03b-scaled.jpg": {
+  "base": "rasoparete/vista-03b-scaled-jpg",
+  "width": 2560,
+  "height": 1280,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/rasoparete/vista-04-1-scaled.jpg": {
+  "base": "rasoparete/vista-04-1-scaled-jpg",
+  "width": 2560,
+  "height": 1280,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/rasoparete/vista-05-1-scaled.jpg": {
+  "base": "rasoparete/vista-05-1-scaled-jpg",
+  "width": 2560,
+  "height": 1280,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/rasoparete/vista-06-1-scaled.jpg": {
+  "base": "rasoparete/vista-06-1-scaled-jpg",
+  "width": 2560,
+  "height": 1280,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/spaccato-assonometrico.jpg": {
+  "base": "spaccato-assonometrico-jpg",
+  "width": 3500,
+  "height": 1750,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3500
+  ]
+ },
+ "/img/stato-di-fatto.jpg": {
+  "base": "stato-di-fatto-jpg",
+  "width": 3264,
+  "height": 2448,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3264
+  ]
+ },
+ "/img/torre/01-min.webp": {
+  "base": "torre/01-min-webp",
+  "width": 2000,
+  "height": 1333,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2000
+  ]
+ },
+ "/img/torre/02-min.webp": {
+  "base": "torre/02-min-webp",
+  "width": 2000,
+  "height": 1333,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2000
+  ]
+ },
+ "/img/torre/03-min.webp": {
+  "base": "torre/03-min-webp",
+  "width": 2000,
+  "height": 1000,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2000
+  ]
+ },
+ "/img/torre/04-min.webp": {
+  "base": "torre/04-min-webp",
+  "width": 2000,
+  "height": 1000,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2000
+  ]
+ },
+ "/img/torre/06_int-min.webp": {
+  "base": "torre/06_int-min-webp",
+  "width": 2000,
+  "height": 1000,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2000
+  ]
+ },
+ "/img/torre/10_int-min.webp": {
+  "base": "torre/10_int-min-webp",
+  "width": 2000,
+  "height": 1000,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2000
+  ]
+ },
+ "/img/torre/A1_IG8101_cut2-min.webp": {
+  "base": "torre/A1_IG8101_cut2-min-webp",
+  "width": 2000,
+  "height": 1552,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2000
+  ]
+ },
+ "/img/torre/due.webp": {
+  "base": "torre/due-webp",
+  "width": 2009,
+  "height": 2844,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2009
+  ]
+ },
+ "/img/villaperrault/pianta-piano-primo-_1-100-scaled.jpg": {
+  "base": "villaperrault/pianta-piano-primo-_1-100-scaled-jpg",
+  "width": 1760,
+  "height": 2560,
+  "widths": [
+   640,
+   1280,
+   1760
+  ]
+ },
+ "/img/villaperrault/pianta-piano-terreno-_1-100-scaled.jpg": {
+  "base": "villaperrault/pianta-piano-terreno-_1-100-scaled-jpg",
+  "width": 1760,
+  "height": 2560,
+  "widths": [
+   640,
+   1280,
+   1760
+  ]
+ },
+ "/img/villaperrault/vista-01-scaled.jpg": {
+  "base": "villaperrault/vista-01-scaled-jpg",
+  "width": 2560,
+  "height": 1280,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/villaperrault/vista-02-scaled.jpg": {
+  "base": "villaperrault/vista-02-scaled-jpg",
+  "width": 2560,
+  "height": 1280,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/villaperrault/vista-03-scaled.jpg": {
+  "base": "villaperrault/vista-03-scaled-jpg",
+  "width": 2560,
+  "height": 1280,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/villaperrault/vista-04-scaled.jpg": {
+  "base": "villaperrault/vista-04-scaled-jpg",
+  "width": 2560,
+  "height": 1280,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/villaperrault/vista-05-scaled.jpg": {
+  "base": "villaperrault/vista-05-scaled-jpg",
+  "width": 2560,
+  "height": 1280,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/villaperrault/vista-06-scaled.jpg": {
+  "base": "villaperrault/vista-06-scaled-jpg",
+  "width": 2560,
+  "height": 1280,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/villaperrault/vista-08-scaled.jpg": {
+  "base": "villaperrault/vista-08-scaled-jpg",
+  "width": 2560,
+  "height": 1280,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/villaperrault/vista-09-scaled.jpg": {
+  "base": "villaperrault/vista-09-scaled-jpg",
+  "width": 2560,
+  "height": 1280,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/villaperrault/vista-10-scaled.jpg": {
+  "base": "villaperrault/vista-10-scaled-jpg",
+  "width": 2560,
+  "height": 1280,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/vista-01.jpg": {
+  "base": "vista-01-jpg",
+  "width": 4000,
+  "height": 2000,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/vista-02.jpg": {
+  "base": "vista-02-jpg",
+  "width": 4000,
+  "height": 2000,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/vista-03.jpg": {
+  "base": "vista-03-jpg",
+  "width": 3000,
+  "height": 1500,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3000
+  ]
+ },
+ "/img/vista-04-assometria.jpg": {
+  "base": "vista-04-assometria-jpg",
+  "width": 4000,
+  "height": 2000,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/vista-esploso-04.jpg": {
+  "base": "vista-esploso-04-jpg",
+  "width": 4000,
+  "height": 2000,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ]
+ },
+ "/img/vista-esterna-01.jpg": {
+  "base": "vista-esterna-01-jpg",
+  "width": 3000,
+  "height": 1500,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3000
+  ]
+ },
+ "/img/vista-esterna-02.jpg": {
+  "base": "vista-esterna-02-jpg",
+  "width": 3000,
+  "height": 1500,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3000
+  ]
+ },
+ "/img/vista-interna-01.jpg": {
+  "base": "vista-interna-01-jpg",
+  "width": 3000,
+  "height": 1500,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3000
+  ]
+ },
+ "/img/vista-interna-02.jpg": {
+  "base": "vista-interna-02-jpg",
+  "width": 3000,
+  "height": 1500,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3000
+  ]
+ },
+ "/img/vista-interna-04-.jpg": {
+  "base": "vista-interna-04--jpg",
+  "width": 3000,
+  "height": 1500,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3000
+  ]
+ },
+ "/img/vivere20metri/01-scaled.jpg": {
+  "base": "vivere20metri/01-scaled-jpg",
+  "width": 2560,
+  "height": 1280,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/vivere20metri/02-scaled.jpg": {
+  "base": "vivere20metri/02-scaled-jpg",
+  "width": 2560,
+  "height": 1280,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/vivere20metri/03-scaled.jpg": {
+  "base": "vivere20metri/03-scaled-jpg",
+  "width": 2560,
+  "height": 1280,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/vivere20metri/04-scaled.jpg": {
+  "base": "vivere20metri/04-scaled-jpg",
+  "width": 2560,
+  "height": 1280,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ },
+ "/img/vivere20metri/05-scaled.jpg": {
+  "base": "vivere20metri/05-scaled-jpg",
+  "width": 2560,
+  "height": 1280,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ]
+ }
+}
