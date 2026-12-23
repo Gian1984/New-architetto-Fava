@@ -15,7 +15,6 @@
     "@googlemaps/markerclusterer": "^2.6.2",
     "@headlessui/vue": "^1.7.23",
     "@heroicons/vue": "^2.2.0",
-    "@nuxt/image": "^1.11.0",
     "@nuxt/scripts": "^0.12.1",
     "@nuxtjs/robots": "^5.5.5",
     "@nuxtjs/sitemap": "^7.4.7",
@@ -27,6 +26,21 @@
     "vue-router": "^4.5.1"
   },
   "devDependencies": {
+    "@nuxtjs/tailwindcss": "^6.14.0",
     "@types/node": "^24.7.2"
+  },
+  "overrides": {
+    "unhead": {
+      "parse5": "^8.1.1"
+    },
+    "readdir-glob": {
+      "minimatch": "^11.0.22"
+    },
+    "@mapbox/node-pre-gyp": {
+      "tar": "^8.1.12"
+    },
+    "tailwind-config-viewer": {
+      "koa": "^3.3.1"
+    }
   }
 }

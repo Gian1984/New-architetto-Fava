@@ -29,7 +29,6 @@ export default defineNuxtConfig({
     },
 
     modules: [
-        '@nuxt/image',
         '@nuxt/scripts',
         '@nuxtjs/tailwindcss',
         '@nuxtjs/sitemap',
